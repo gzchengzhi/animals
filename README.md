@@ -1,112 +1,113 @@
-# Miniature LLM
+# animals LLM
 
-> **GitHub 发布候选：`v0.1.0`（2026-12-29）**  
+> \*\*GitHub 发布候选：`v0.1.0`（2026-12-29）\*\*  
 > 当前版本包含概念网络、扩展小动物领域、六种随机情绪语调和可选小模型。
-> 发布正文见 [GITHUB_RELEASE.md](GITHUB_RELEASE.md)，变更记录见
-> [CHANGELOG.md](CHANGELOG.md)，发布步骤见 [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md)。
+> 发布正文见 \[GITHUB\_RELEASE.md](GITHUB\_RELEASE.md)，变更记录见
+> \[CHANGELOG.md](CHANGELOG.md)，发布步骤见 \[RELEASE\_CHECKLIST.md](RELEASE\_CHECKLIST.md)。
 
-Companion code for Chapter 3 of *The Principles of Large Language Models and 
-Their Construction: A Comparative Study Based on Linguistics and Cognitive 
+Companion code for Chapter 3 of *The Principles of Large Language Models and
+Their Construction: A Comparative Study Based on Linguistics and Cognitive
 Psychology*.
 
-A complete, transparent implementation of a small decoder-only Transformer 
-language model, built from scratch with PyTorch. The model trains in minutes 
+A complete, transparent implementation of a small decoder-only Transformer
+language model, built from scratch with PyTorch. The model trains in minutes
 on an ordinary personal computer and is designed to be read line by line.
 
----
+\---
 
 ## Overview
 
 This repository accompanies Chapter 3 of the book. It provides:
 
-- A fully transparent implementation of a decoder-only Transformer
-- A curated MCS knowledge base with explicit positive, negative, and unknown semantics
-- A generated training corpus constrained by that knowledge base
-- Deduplicated pretraining text with fact-level provenance
-- Balanced SFT dialogues plus parallel knowledge-grounded splits
-- A shared tokenizer with atomic role tokens, explicit unknown handling, and
-  assistant-only shifted SFT labels
-- Training and generation scripts that run on a personal computer
-- Four verification experiments that compare cognitive models of language 
-  with the miniature LLM's behavior
+* A fully transparent implementation of a decoder-only Transformer
+* A curated MCS knowledge base with explicit positive, negative, and unknown semantics
+* A generated training corpus constrained by that knowledge base
+* Deduplicated pretraining text with fact-level provenance
+* Balanced SFT dialogues plus parallel knowledge-grounded splits
+* A shared tokenizer with atomic role tokens, explicit unknown handling, and
+assistant-only shifted SFT labels
+* Training and generation scripts that run on a personal computer
+* Four verification experiments that compare cognitive models of language
+with the miniature LLM's behavior
 
 With the generated 204-token vocabulary, the default model has **835,840
 parameters** and a 128-token context. It is a small teaching baseline, not yet
 the planned five-million-parameter configuration.
 
----
+\---
 
 ## Repository Structure
-miniature-llm/
+
+animals/
 ├── README.md # Project overview, training, and usage
-├── GITHUB_RELEASE.md # Copy-ready GitHub Release notes
+├── GITHUB\_RELEASE.md # Copy-ready GitHub Release notes
 ├── CHANGELOG.md # Semantic-version change history
-├── RELEASE_CHECKLIST.md # Maintainer release and acceptance checklist
+├── RELEASE\_CHECKLIST.md # Maintainer release and acceptance checklist
 ├── LICENSE # MIT License
 ├── requirements.txt # Python dependencies
 ├── config.py # Central configuration
 ├── train.py # Pretraining with early stopping and best-checkpoint saving
-├── train_sft.py # Multi-turn supervised fine-tuning
+├── train\_sft.py # Multi-turn supervised fine-tuning
 ├── generate.py # Chinese pretraining samples; optional English gloss
 ├── chat.py # Chinese multi-turn SFT inference
-├── answer_engine.py # Deterministic KB answer selection
-├── answer_verifier.py # Entity and polarity checks for paraphrases
-├── chat_verbalizer.py # KB answering plus optional neural verbalization
-├── emotion_verbalizer.py # Random intonation bank by default; optional neural verbalizer
+├── answer\_engine.py # Deterministic KB answer selection
+├── answer\_verifier.py # Entity and polarity checks for paraphrases
+├── chat\_verbalizer.py # KB answering plus optional neural verbalization
+├── emotion\_verbalizer.py # Random intonation bank by default; optional neural verbalizer
 ├── concept/
 │ ├── core.py # Sparse evidence graph, rules, activation, and persistence
 │ ├── adapter.py # MCS compiler and exhaustive shadow validation
 │ ├── answerer.py # Expanded-domain concept-primary answer selection
 │ ├── emotion.py # Reactions, weight-graded uncertainty, intensity, and verification
-│ ├── emotion_phrases.py # 120 frames, curated intensity subsets, and 40 preference frames
+│ ├── emotion\_phrases.py # 120 frames, curated intensity subsets, and 40 preference frames
 │ └── shadow.py # Per-turn read-only comparison and display formatting
 ├── tests/
-│ ├── test_concept_network.py # Evidence, rules, activation, and persistence tests
-│ ├── test_concept_shadow.py # Live shadow and command-line integration tests
-│ ├── test_emotion_reactions.py # Emotional reactions, strict verification, and CLI tests
-│ └── test_expanded_domain.py # Expanded facts, attributes, rules, verifier, and CLI tests
+│ ├── test\_concept\_network.py # Evidence, rules, activation, and persistence tests
+│ ├── test\_concept\_shadow.py # Live shadow and command-line integration tests
+│ ├── test\_emotion\_reactions.py # Emotional reactions, strict verification, and CLI tests
+│ └── test\_expanded\_domain.py # Expanded facts, attributes, rules, verifier, and CLI tests
 ├── data/
-│ ├── mcs_kb.json # Curated entities, roles, states, and facts
-│ ├── build_corpus.py # Validates the KB and generates the legacy corpus
-│ ├── build_pretrain.py # Builds pretrain.txt and fact-traceable JSONL
-│ ├── build_dialogues.py # Builds and group-splits multi-turn SFT data
-│ ├── dialogue_dataset.py # Assistant-only shifted labels and padding collator
+│ ├── mcs\_kb.json # Curated entities, roles, states, and facts
+│ ├── build\_corpus.py # Validates the KB and generates the legacy corpus
+│ ├── build\_pretrain.py # Builds pretrain.txt and fact-traceable JSONL
+│ ├── build\_dialogues.py # Builds and group-splits multi-turn SFT data
+│ ├── dialogue\_dataset.py # Assistant-only shifted labels and padding collator
 │ ├── knowledge.py # Shared fact rendering and rule-based retrieval
-│ ├── build_verbalizer.py # Builds canonical-answer paraphrase pairs
-│ ├── build_tokenizer.py # Fits the shared tokenizer on all text sources
+│ ├── build\_verbalizer.py # Builds canonical-answer paraphrase pairs
+│ ├── build\_tokenizer.py # Fits the shared tokenizer on all text sources
 │ ├── pretrain.txt / pretrain.jsonl
-│ ├── dialogue_train.jsonl / dialogue_validation.jsonl / dialogue_test.jsonl
-│ ├── dialogue_grounded_train.jsonl / dialogue_grounded_validation.jsonl
-│ ├── dialogue_grounded_test.jsonl # Parallel knowledge-grounded splits
-│ ├── verbalizer_train.jsonl / verbalizer_validation.jsonl / verbalizer_test.jsonl
+│ ├── dialogue\_train.jsonl / dialogue\_validation.jsonl / dialogue\_test.jsonl
+│ ├── dialogue\_grounded\_train.jsonl / dialogue\_grounded\_validation.jsonl
+│ ├── dialogue\_grounded\_test.jsonl # Parallel knowledge-grounded splits
+│ ├── verbalizer\_train.jsonl / verbalizer\_validation.jsonl / verbalizer\_test.jsonl
 │ └── tokenizer.json # Shared vocabulary and atomic special tokens
 ├── model/
 │ ├── init.py
 │ ├── tokenizer.py # Character-level tokenizer
 │ ├── attention.py # Causal self-attention
 │ ├── transformer.py # Transformer block and feed-forward network
-│ ├── mini_llm.py # Full model
+│ ├── mini\_llm.py # Full model
 │ └── glossary.py # Chinese-to-English character gloss
 ├── experiments/
 │ ├── init.py
-│ ├── exp_a_sentence_strength.py
-│ ├── exp_b_semantic_distance.py
-│ ├── exp_c_construction_frequency.py
-│ └── exp_d_learning_curve.py
+│ ├── exp\_a\_sentence\_strength.py
+│ ├── exp\_b\_semantic\_distance.py
+│ ├── exp\_c\_construction\_frequency.py
+│ └── exp\_d\_learning\_curve.py
 └── notebooks/
 └── walkthrough.ipynb # Interactive tutorial (optional)
 
 text
 
----
+\---
 
 ## Quick Start
 
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/gzchengzhi/miniature-llm.git
-cd miniature-llm
+git clone https://github.com/gzchengzhi/animals.git
+cd animals
 Step 2: Install dependencies
 bash
 pip install -r requirements.txt
@@ -117,11 +118,11 @@ OMP: Error #15: Initializing libiomp5md.dll, but found libiomp5md.dll
 already initialized.
 
 The data-building scripts do not require PyTorch. In particular,
-build_tokenizer.py reads JSONL directly and must not import dialogue_dataset.py.
+build\_tokenizer.py reads JSONL directly and must not import dialogue\_dataset.py.
 If that command raises an OpenMP error, update to this revision rather than
-setting KMP_DUPLICATE_LIB_OK globally.
+setting KMP\_DUPLICATE\_LIB\_OK globally.
 
-For actual PyTorch training on Windows, KMP_DUPLICATE_LIB_OK=TRUE is only a
+For actual PyTorch training on Windows, KMP\_DUPLICATE\_LIB\_OK=TRUE is only a
 temporary workaround for duplicate OpenMP runtimes, not a proper dependency
 fix. Prefer removing duplicate runtime installations or using a clean virtual
 environment when possible.
@@ -129,10 +130,10 @@ environment when possible.
 Step 3: Validate the KB and build all tokenizer/pretraining/SFT data
 
 ```bash
-python data/build_corpus.py --validate-only
-python data/build_pretrain.py
-python data/build_dialogues.py
-python data/build_tokenizer.py
+python data/build\_corpus.py --validate-only
+python data/build\_pretrain.py
+python data/build\_dialogues.py
+python data/build\_tokenizer.py
 ```
 
 The KB validator checks entity references, aliases, relation types, role consistency,
@@ -151,9 +152,9 @@ facts and supervises only the current assistant answer. Earlier turns are contex
 not repeated targets. Context-reading examples pair the same question with different
 true fact subsets and optional distractors, so the answer must depend on `<facts>`.
 
-`dialogue_dataset.py` shifts labels for the existing MiniLLM interface. Retrieved facts,
+`dialogue\_dataset.py` shifts labels for the existing MiniLLM interface. Retrieved facts,
 user content, earlier assistant turns, role markers, and padding use
-`ignore_index=-100`. Only the current assistant content and its `<eos>` are supervised.
+`ignore\_index=-100`. Only the current assistant content and its `<eos>` are supervised.
 
 Step 4: Pretrain
 
@@ -167,8 +168,9 @@ validation checkpoint, not merely the last one, and stops after five evaluations
 without sufficient improvement.
 
 Outputs:
-- checkpoints/mini_llm.pt
-- checkpoints/tokenizer.json
+
+* checkpoints/mini\_llm.pt
+* checkpoints/tokenizer.json
 
 A falling loss demonstrates learning, but does not by itself establish factual
 or fluent generation. Inspect samples before treating pretraining as converged.
@@ -176,7 +178,7 @@ or fluent generation. Inspect samples before treating pretraining as converged.
 Step 5: Run SFT
 
 ```bash
-python train_sft.py
+python train\_sft.py
 ```
 
 This loads the pretrained model and shared tokenizer, trains on 207 balanced
@@ -184,30 +186,32 @@ baseline dialogues, validates on 69 held-out-template dialogues, and saves the b
 validation epoch. Only assistant content and its ending `<eos>` contribute to the loss.
 
 Outputs:
-- checkpoints/mcs_sft.pt
-- checkpoints/mcs_sft_tokenizer.json
+
+* checkpoints/mcs\_sft.pt
+* checkpoints/mcs\_sft\_tokenizer.json
 
 For the turn-level knowledge-grounded experiment, start from the same pretraining
 checkpoint. It uses 453 training examples and 151 validation examples:
 
 ```bash
-python train_sft.py --grounded --learning-rate 2e-5 --epochs 30 --patience 5
+python train\_sft.py --grounded --learning-rate 2e-5 --epochs 30 --patience 5
 ```
 
 Grounded outputs are kept separate from the baseline:
-- checkpoints/mcs_sft_grounded.pt
-- checkpoints/mcs_sft_grounded_tokenizer.json
+
+* checkpoints/mcs\_sft\_grounded.pt
+* checkpoints/mcs\_sft\_grounded\_tokenizer.json
 
 For a two-step pipeline smoke test:
 
 ```bash
-python train_sft.py --epochs 1 --max-steps-per-epoch 2 --eval-batches 2
+python train\_sft.py --epochs 1 --max-steps-per-epoch 2 --eval-batches 2
 ```
 
 Step 6: Generate pretraining samples or chat
 
 ```bash
-python generate.py --prompt "虎" --max_new_tokens 30
+python generate.py --prompt "虎" --max\_new\_tokens 30
 python chat.py
 ```
 
@@ -240,22 +244,22 @@ the canonical answer.
 Build the verbalization pairs (913 train, 213 validation, 260 test):
 
 ```bash
-python data/build_verbalizer.py
-python data/build_tokenizer.py
-python train_sft.py --stage verbalizer --train-data data/verbalizer_train.jsonl --validation-data data/verbalizer_validation.jsonl --learning-rate 2e-4 --epochs 30 --patience 5 --output checkpoints/mcs_verbalizer.pt
+python data/build\_verbalizer.py
+python data/build\_tokenizer.py
+python train\_sft.py --stage verbalizer --train-data data/verbalizer\_train.jsonl --validation-data data/verbalizer\_validation.jsonl --learning-rate 2e-4 --epochs 30 --patience 5 --output checkpoints/mcs\_verbalizer.pt
 ```
 
 Run the knowledge-only baseline without importing PyTorch:
 
 ```bash
-python chat_verbalizer.py --template-only
+python chat\_verbalizer.py --template-only
 ```
 
 Run model verbalization with verification and canonical fallback:
 
 ```bash
-python chat_verbalizer.py
-python chat_verbalizer.py --prompt "老虎吃草吗？" --show-decision
+python chat\_verbalizer.py
+python chat\_verbalizer.py --prompt "老虎吃草吗？" --show-decision
 ```
 
 ### 通用概念网络内核（只读影子模式）
@@ -264,26 +268,26 @@ python chat_verbalizer.py --prompt "老虎吃草吗？" --show-decision
 它把直接证据、推导证据、未知和冲突分开处理；扩散激活只用于联想排序，
 不参与事实真值判断。网络采用稀疏存储，不预建实体之间的全连接矩阵。
 
-从现有审定知识库编译网络，并与原 `answer_engine` 穷举核对全部 400 种
+从现有审定知识库编译网络，并与原 `answer\_engine` 穷举核对全部 400 种
 实体—关系组合：
 
 ```bash
-python data/build_concept_network.py
+python data/build\_concept\_network.py
 python -m unittest discover -s tests -v
 ```
 
 当前知识库的验收基线为：33 条正事实、32 条显式否定、335 条未知关系、
 0 条冲突，影子核对结果为 400/400 一致。构建命令输出：
 
-- `data/concept_network.json`：直接证据、人工规则、关联权重和来源信息；
-- `data/concept_network_validation.json`：逐组合一致性报告。
+* `data/concept\_network.json`：直接证据、人工规则、关联权重和来源信息；
+* `data/concept\_network\_validation.json`：逐组合一致性报告。
 
 最小调用方式：
 
 ```python
 from concept import ConceptNetworkAdapter
 
-adapter = ConceptNetworkAdapter.load("data/concept_network.json")
+adapter = ConceptNetworkAdapter.load("data/concept\_network.json")
 result = adapter.query("虎", "吃", "羊")
 assert result.status == "direct" and result.value is True
 
@@ -295,9 +299,9 @@ assert unknown.status == "unknown" and unknown.value is None
 润色之前显示实时核对结果，但最终回答始终沿用原结果：
 
 ```bash
-python chat_verbalizer.py --concept-shadow
-python chat_verbalizer.py --template-only --concept-shadow
-python chat_verbalizer.py --template-only --concept-shadow --show-decision --prompt "老虎吃草吗？"
+python chat\_verbalizer.py --concept-shadow
+python chat\_verbalizer.py --template-only --concept-shadow
+python chat\_verbalizer.py --template-only --concept-shadow --show-decision --prompt "老虎吃草吗？"
 ```
 
 二元判断显示概念状态、真值和证据来源；饮食、动作及反向查询核对完整列表；
@@ -313,15 +317,15 @@ JSON 持久化。`concept/shadow.py` 负责逐轮只读比较。
 ### 扩展动物、关系与属性（概念网络主导模式）
 
 扩展实验保留原有知识库、原回答路径和只读影子模式，改用独立文件与独立润色器，
-不覆盖旧检查点。`data/build_expanded_domain.py` 在原有领域上新增兔、鹿、鼠、猫、鱼，
+不覆盖旧检查点。`data/build\_expanded\_domain.py` 在原有领域上新增兔、鹿、鼠、猫、鱼，
 以及强壮、敏捷、温顺、胆小、可爱、凶猛六个属性概念。扩展知识库含 90 条正事实、
 46 条显式否定和 4 条人工 Horn 规则，共 136 条直接证据。没有证据的关系仍为未知。
 
 四条规则只从网络中的显式事实推导功能角色：
 
-- 吃某种动物的动物是捕食者；
-- 被其他动物吃的动物是猎物；
-- 同时取食植物和动物（或食物）的动物是杂食者。
+* 吃某种动物的动物是捕食者；
+* 被其他动物吃的动物是猎物；
+* 同时取食植物和动物（或食物）的动物是杂食者。
 
 捕食者、猎物和杂食者的查询结果为 `inferred`；羊、牛、虫、兔、鹿的植食者证据为
 `direct`。实体元数据中的类别只用于构建验收，`concept/answerer.py` 运行时不读取这些
@@ -330,27 +334,27 @@ JSON 持久化。`concept/shadow.py` 负责逐轮只读比较。
 构建并验证扩展知识库和网络：
 
 ```bash
-python data/build_expanded_domain.py
-python data/build_expanded_verbalizer.py
+python data/build\_expanded\_domain.py
+python data/build\_expanded\_verbalizer.py
 ```
 
 输出包括：
 
-- `data/mcs_kb_expanded.json`：扩展知识库；
-- `data/concept_network_expanded.json`：32 个概念、136 条直接证据和 4 个规则神经元；
-- `data/expanded_domain_validation.json`：事实与 18 个预期动物角色的验收结果；
-- `data/expanded/`：按问题组切分的润色训练、验证、测试数据及 169-token 词表。
+* `data/mcs\_kb\_expanded.json`：扩展知识库；
+* `data/concept\_network\_expanded.json`：32 个概念、136 条直接证据和 4 个规则神经元；
+* `data/expanded\_domain\_validation.json`：事实与 18 个预期动物角色的验收结果；
+* `data/expanded/`：按问题组切分的润色训练、验证、测试数据及 169-token 词表。
 
 扩展词表与旧词表不同，因此使用 `--from-scratch` 训练独立的 831,360 参数润色器，
 不读取或覆盖旧预训练模型：
 
 ```bash
-python train_sft.py --from-scratch --stage verbalizer \
-  --tokenizer data/expanded/tokenizer.json \
-  --train-data data/expanded/verbalizer_train.jsonl \
-  --validation-data data/expanded/verbalizer_validation.jsonl \
-  --epochs 50 --patience 8 --batch-size 8 --learning-rate 2e-4 \
-  --output checkpoints/mcs_expanded_verbalizer.pt
+python train\_sft.py --from-scratch --stage verbalizer \\
+  --tokenizer data/expanded/tokenizer.json \\
+  --train-data data/expanded/verbalizer\_train.jsonl \\
+  --validation-data data/expanded/verbalizer\_validation.jsonl \\
+  --epochs 50 --patience 8 --batch-size 8 --learning-rate 2e-4 \\
+  --output checkpoints/mcs\_expanded\_verbalizer.pt
 ```
 
 概念网络主导模式下，完整对话历史只供概念回答器解析指代；小模型仅读取当前问题和
@@ -358,16 +362,16 @@ python train_sft.py --from-scratch --stage verbalizer \
 标准答案：
 
 ```bash
-python chat_verbalizer.py --concept-primary --kb data/mcs_kb_expanded.json --template-only
-python chat_verbalizer.py --concept-primary --kb data/mcs_kb_expanded.json --temperature 0
-python chat_verbalizer.py --concept-primary --kb data/mcs_kb_expanded.json \
+python chat\_verbalizer.py --concept-primary --kb data/mcs\_kb\_expanded.json --template-only
+python chat\_verbalizer.py --concept-primary --kb data/mcs\_kb\_expanded.json --temperature 0
+python chat\_verbalizer.py --concept-primary --kb data/mcs\_kb\_expanded.json \\
   --prompt "小猫是捕食者吗？" --show-decision
 ```
 
 独立测试集评估：
 
 ```bash
-python data/evaluate_expanded_verbalizer.py
+python data/evaluate\_expanded\_verbalizer.py
 python -m unittest discover -s tests -v
 ```
 
@@ -379,8 +383,8 @@ python -m unittest discover -s tests -v
 
 ### 可选短句情绪反应与随机语调库
 
-`emotion_verbalizer.py` 是独立实验路径，不改变原对话程序。反应方式分为平静、喜悦、
-惊讶、恐惧、赞叹、厌恶六类。`concept/emotion_phrases.py` 为每类保存 20 个语调框架，
+`emotion\_verbalizer.py` 是独立实验路径，不改变原对话程序。反应方式分为平静、喜悦、
+惊讶、恐惧、赞叹、厌恶六类。`concept/emotion\_phrases.py` 为每类保存 20 个语调框架，
 共 120 个普通反应框架；平静状态也有“嗯”“对”“是的”“按现有信息”等变化，不再只
 重复标准答案。程序随机调用框架，并可由用户显式指定反应。例如强大能力默认引发赞叹，
 亲和属性引发喜悦，捕食关系可以引发恐惧，信息空缺保持平静。
@@ -390,10 +394,10 @@ python -m unittest discover -s tests -v
 小模型润色普通事实回答。`--seed` 可固定随机语调和自动偏好，便于测试与复现：
 
 ```bash
-python emotion_verbalizer.py --prompt "小猫吃老鼠吗？" --show-decision
-python emotion_verbalizer.py --prompt "小鹿敏捷吗？" --emotion praise --seed 7
-python emotion_verbalizer.py --prompt "老虎强壮吗？" --template-only
-python emotion_verbalizer.py --use-model --prompt "老虎强壮吗？" --show-decision
+python emotion\_verbalizer.py --prompt "小猫吃老鼠吗？" --show-decision
+python emotion\_verbalizer.py --prompt "小鹿敏捷吗？" --emotion praise --seed 7
+python emotion\_verbalizer.py --prompt "老虎强壮吗？" --template-only
+python emotion\_verbalizer.py --use-model --prompt "老虎强壮吗？" --show-decision
 ```
 
 “你喜欢虫子吗？”等第二人称偏好问题会在事实回答和多轮指代之前单独识别，不再解释为
@@ -403,19 +407,19 @@ python emotion_verbalizer.py --use-model --prompt "老虎强壮吗？" --show-de
 喜好。这些只是声明为模拟的反应和偏好，不是知识库事实，不自动写回网络，也不主张模型
 具有真实情绪或真实喜好。
 
-原有神经实验保持不变。`data/build_emotion_verbalizer.py` 从概念网络实际回答构造
+原有神经实验保持不变。`data/build\_emotion\_verbalizer.py` 从概念网络实际回答构造
 139 个问题、287 个问题—反应组合，共 861 条短句样本；训练／验证／测试分别为
 513／177／171 条，最长模型输入为 116 token。需要重训旧神经基线时运行：
 
 ```bash
-python data/build_emotion_verbalizer.py
-python train_sft.py --from-scratch --stage verbalizer \
-  --tokenizer data/emotion/tokenizer.json \
-  --train-data data/emotion/emotion_train.jsonl \
-  --validation-data data/emotion/emotion_validation.jsonl \
-  --block-size 256 --epochs 50 --patience 8 --batch-size 8 \
-  --learning-rate 2e-4 --output checkpoints/mcs_emotion_verbalizer.pt
-python data/evaluate_emotion_verbalizer.py
+python data/build\_emotion\_verbalizer.py
+python train\_sft.py --from-scratch --stage verbalizer \\
+  --tokenizer data/emotion/tokenizer.json \\
+  --train-data data/emotion/emotion\_train.jsonl \\
+  --validation-data data/emotion/emotion\_validation.jsonl \\
+  --block-size 256 --epochs 50 --patience 8 --batch-size 8 \\
+  --learning-rate 2e-4 --output checkpoints/mcs\_emotion\_verbalizer.pt
+python data/evaluate\_emotion\_verbalizer.py
 ```
 
 该模型有 848,512 个参数，最佳验证损失为 0.3054。上一版三框架神经基线在 57 个按问题
@@ -437,11 +441,11 @@ python data/evaluate_emotion_verbalizer.py
 {"subject": "虎", "relation": "具有", "object": "强壮", "weight": 1.8}
 ```
 
-`ConceptNetworkAdapter.from_kb()` 会读取该字段；`data/build_corpus.py --validate-only`
+`ConceptNetworkAdapter.from\_kb()` 会读取该字段；`data/build\_corpus.py --validate-only`
 会拒绝非数值、非有限值及超出范围的权重。已有 `strengthen()`、`weaken()` 和时间衰减
 行为保持独立，权重不进入 Horn 规则的真值计算。
 
-对话层将原始权重除以 2 并截断到 `[0, 1]`，仅用于表达分档：归一化值小于 0.25 为较弱，
+对话层将原始权重除以 2 并截断到 `\[0, 1]`，仅用于表达分档：归一化值小于 0.25 为较弱，
 大于等于 0.25 且小于 0.75 为中等，达到 0.75 为较强，对应原始权重的主要分界点 0.5 和 1.5。
 平静、平稳语调使用较缓和的框架，中等权重使用一般情绪框架，较强关联才使用“太可怕了”
 “太精彩了”等强烈框架。平静反应本身不会为了配合权重而变得激烈。
@@ -459,10 +463,10 @@ python data/evaluate_emotion_verbalizer.py
 
 Step 7: Run verification experiments
 bash
-python experiments/exp_a_sentence_strength.py
-python experiments/exp_b_semantic_distance.py
-python experiments/exp_c_construction_frequency.py
-python experiments/exp_d_learning_curve.py
+python experiments/exp\_a\_sentence\_strength.py
+python experiments/exp\_b\_semantic\_distance.py
+python experiments/exp\_c\_construction\_frequency.py
+python experiments/exp\_d\_learning\_curve.py
 Each experiment prints a table comparing a cognitive model's predictions
 with the miniature LLM's behavior.
 
@@ -502,18 +506,18 @@ Configuration
 All hyperparameters are defined in config.py. The key parameters are:
 
 Parameter	Default	Description
-block_size	128	Context length in tokens
-n_layer	4	Number of Transformer blocks
-n_head	4	Number of attention heads
-n_embd	128	Embedding dimension
-batch_size	8	Pretraining batch size
-learning_rate	3e-4	Peak pretraining learning rate
-max_iters	500	Maximum pretraining iterations; early stopping is enabled
+block\_size	128	Context length in tokens
+n\_layer	4	Number of Transformer blocks
+n\_head	4	Number of attention heads
+n\_embd	128	Embedding dimension
+batch\_size	8	Pretraining batch size
+learning\_rate	3e-4	Peak pretraining learning rate
+max\_iters	500	Maximum pretraining iterations; early stopping is enabled
 temperature	0.3	Sampling temperature for generation
-top_k	10	Top-k sampling for generation
-To increase the model's capacity, increase n_layer, n_head, and n_embd.
-A standard configuration (n_layer=6, n_head=6, n_embd=384,
-block_size=256) yields approximately 10.6 million parameters and trains in
+top\_k	10	Top-k sampling for generation
+To increase the model's capacity, increase n\_layer, n\_head, and n\_embd.
+A standard configuration (n\_layer=6, n\_head=6, n\_embd=384,
+block\_size=256) yields approximately 10.6 million parameters and trains in
 under an hour on a GPU.
 
 Hardware Requirements
@@ -528,7 +532,7 @@ training but is not required.
 
 Troubleshooting
 OMP: Error #15 on Windows
-Add os.environ['KMP_DUPLICATE_LIB_OK'] = 'TRUE' at the top of train.py
+Add os.environ\['KMP\_DUPLICATE\_LIB\_OK'] = 'TRUE' at the top of train.py
 and generate.py, before importing PyTorch. See Step 2 above.
 
 SyntaxError: invalid syntax in config.py
@@ -544,8 +548,8 @@ FileNotFoundError: Corpus not found
 Run the corpus generator first:
 
 bash
-python data/build_corpus.py
-FileNotFoundError: checkpoints/mini_llm.pt
+python data/build\_corpus.py
+FileNotFoundError: checkpoints/mini\_llm.pt
 Train the model first:
 
 bash
@@ -573,8 +577,8 @@ book should be robust across runs.
 Extending the Repository
 The code is designed to be modified. Common extensions:
 
-Change the domain. Curate entities, states, and facts in data/mcs_kb.json,
-then rerun build_pretrain.py, build_dialogues.py, and build_tokenizer.py.
+Change the domain. Curate entities, states, and facts in data/mcs\_kb.json,
+then rerun build\_pretrain.py, build\_dialogues.py, and build\_tokenizer.py.
 Do not introduce facts only in a generator: the knowledge base is the single
 source of truth. The shared tokenizer adapts to all resulting text.
 
@@ -582,7 +586,7 @@ Add experiments. Create a new script in experiments/. Import
 MiniLLM, CharTokenizer, and the relevant helpers from model/ and
 train.py.
 
-Train a larger model. Increase n_layer, n_head, and n_embd in
+Train a larger model. Increase n\_layer, n\_head, and n\_embd in
 config.py. Expect longer training times and larger memory requirements.
 
 Add tools or agents. The generate.py script can be extended into a
@@ -615,10 +619,11 @@ provided that the original copyright notice is retained.
 Contact
 For questions, corrections, or suggestions, please open an issue on GitHub:
 
-https://github.com/gzchengzhi/miniature-llm/issues
+https://github.com/gzchengzhi/animals/issues
 
 Acknowledgments
-The architecture of this miniature LLM is inspired by Andrej Karpathy's
+The architecture of this miniature LLM and animals is inspired by Andrej Karpathy's
 NanoGPT and by the original Transformer paper (Vaswani et al., 2017). The
 Mini Chinese Language System corpus is based on the conceptual triangle model
 proposed in the author's earlier work on computational linguistics.
+
