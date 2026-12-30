@@ -1,0 +1,52 @@
+{
+  "splits": {
+    "train": 657,
+    "validation": 201,
+    "test": 185
+  },
+  "intents": {
+    "train": {
+      "verbalizer_action": 42,
+      "verbalizer_attribute": 30,
+      "verbalizer_binary": 240,
+      "verbalizer_category": 39,
+      "verbalizer_description": 36,
+      "verbalizer_diet": 42,
+      "verbalizer_reverse_attribute": 24,
+      "verbalizer_reverse_diet": 42,
+      "verbalizer_unknown_attribute": 102,
+      "verbalizer_unknown_category": 51,
+      "verbalizer_unknown_entity": 6,
+      "verbalizer_unknown_relation": 2,
+      "verbalizer_unsupported": 1
+    },
+    "validation": {
+      "verbalizer_action": 12,
+      "verbalizer_attribute": 12,
+      "verbalizer_binary": 75,
+      "verbalizer_category": 12,
+      "verbalizer_description": 12,
+      "verbalizer_diet": 12,
+      "verbalizer_reverse_attribute": 6,
+      "verbalizer_reverse_diet": 12,
+      "verbalizer_unknown_attribute": 30,
+      "verbalizer_unknown_category": 18
+    },
+    "test": {
+      "verbalizer_action": 12,
+      "verbalizer_attribute": 15,
+      "verbalizer_binary": 69,
+      "verbalizer_category": 9,
+      "verbalizer_description": 6,
+      "verbalizer_diet": 12,
+      "verbalizer_reverse_attribute": 6,
+      "verbalizer_reverse_diet": 12,
+      "verbalizer_unknown_attribute": 27,
+      "verbalizer_unknown_category": 15,
+      "verbalizer_unknown_relation": 2
+    }
+  },
+  "vocab_size": 169,
+  "max_dialogue_tokens": 67,
+  "source_questions": 349
+}

@@ -1,0 +1,17 @@
+{
+  "records": 627,
+  "unique_texts": 627,
+  "characters_including_newlines": 7071,
+  "record_types": {
+    "alias": 10,
+    "category": 33,
+    "connected_passage": 22,
+    "kind": 10,
+    "negative_fact": 192,
+    "positive_fact": 330,
+    "principle": 2,
+    "state": 28
+  },
+  "template_groups": 42,
+  "seed": 1337
+}

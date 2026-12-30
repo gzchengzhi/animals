@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "mode": "read_only_shadow",
+  "total_cases": 400,
+  "matched_cases": 400,
+  "counts": {
+    "positive": 33,
+    "negative": 32,
+    "unknown": 335,
+    "conflict": 0
+  },
+  "network_stats": {
+    "concepts": 14,
+    "unique_triples": 65,
+    "direct_evidence": 65,
+    "associations": 65,
+    "rules": 0,
+    "neurons": 0
+  },
+  "mismatches": []
+}

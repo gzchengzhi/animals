@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "positive_facts": 90,
+  "negative_facts": 46,
+  "rules": 4,
+  "role_status": {
+    "虎:捕食者": "inferred",
+    "狐:捕食者": "inferred",
+    "狗:捕食者": "inferred",
+    "鸡:猎物": "inferred",
+    "鸡:杂食者": "inferred",
+    "羊:猎物": "inferred",
+    "羊:植食者": "direct",
+    "牛:猎物": "inferred",
+    "牛:植食者": "direct",
+    "虫:猎物": "inferred",
+    "虫:植食者": "direct",
+    "兔:猎物": "inferred",
+    "兔:植食者": "direct",
+    "鹿:猎物": "inferred",
+    "鹿:植食者": "direct",
+    "鼠:猎物": "inferred",
+    "鼠:杂食者": "inferred",
+    "猫:捕食者": "inferred",
+    "鱼:猎物": "inferred"
+  },
+  "network_stats": {
+    "concepts": 32,
+    "unique_triples": 136,
+    "direct_evidence": 136,
+    "associations": 136,
+    "rules": 4,
+    "neurons": 4
+  },
+  "mismatches": []
+}

@@ -1,0 +1,40 @@
+{
+  "splits": {
+    "train": 913,
+    "validation": 213,
+    "test": 260
+  },
+  "intents": {
+    "train": {
+      "verbalizer_action": 54,
+      "verbalizer_binary": 309,
+      "verbalizer_category": 72,
+      "verbalizer_diet": 297,
+      "verbalizer_reverse_diet": 21,
+      "verbalizer_unknown_entity": 18,
+      "verbalizer_unknown_relation": 142
+    },
+    "validation": {
+      "verbalizer_action": 18,
+      "verbalizer_binary": 60,
+      "verbalizer_diet": 81,
+      "verbalizer_reverse_diet": 21,
+      "verbalizer_unknown_entity": 6,
+      "verbalizer_unknown_relation": 27
+    },
+    "test": {
+      "verbalizer_action": 12,
+      "verbalizer_binary": 90,
+      "verbalizer_category": 24,
+      "verbalizer_diet": 51,
+      "verbalizer_reverse_diet": 21,
+      "verbalizer_unknown_entity": 6,
+      "verbalizer_unknown_relation": 56
+    }
+  },
+  "skipped_unsupported": {
+    "train": 74,
+    "validation": 60,
+    "test": 43
+  }
+}

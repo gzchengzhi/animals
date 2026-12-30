@@ -1,0 +1,3888 @@
+{
+  "schema_version": "1.0",
+  "concepts": {
+    "虎": {
+      "kind": "动物",
+      "aliases": [
+        "虎",
+        "老虎"
+      ],
+      "categories": [
+        "捕食者"
+      ]
+    },
+    "狐": {
+      "kind": "动物",
+      "aliases": [
+        "狐",
+        "狐狸"
+      ],
+      "categories": [
+        "捕食者"
+      ]
+    },
+    "狗": {
+      "kind": "动物",
+      "aliases": [
+        "狗",
+        "小狗"
+      ],
+      "categories": [
+        "捕食者"
+      ]
+    },
+    "鸡": {
+      "kind": "动物",
+      "aliases": [
+        "鸡",
+        "小鸡"
+      ],
+      "categories": [
+        "猎物",
+        "杂食者"
+      ]
+    },
+    "羊": {
+      "kind": "动物",
+      "aliases": [
+        "羊",
+        "小羊"
+      ],
+      "categories": [
+        "猎物",
+        "植食者"
+      ]
+    },
+    "牛": {
+      "kind": "动物",
+      "aliases": [
+        "牛",
+        "小牛"
+      ],
+      "categories": [
+        "猎物",
+        "植食者"
+      ]
+    },
+    "虫": {
+      "kind": "动物",
+      "aliases": [
+        "虫",
+        "虫子"
+      ],
+      "categories": [
+        "猎物",
+        "植食者"
+      ]
+    },
+    "草": {
+      "kind": "植物",
+      "aliases": [
+        "草",
+        "青草"
+      ]
+    },
+    "麦": {
+      "kind": "植物",
+      "aliases": [
+        "麦",
+        "麦子"
+      ]
+    },
+    "肉": {
+      "kind": "食物",
+      "aliases": [
+        "肉",
+        "肉类"
+      ]
+    },
+    "兔": {
+      "kind": "动物",
+      "aliases": [
+        "兔",
+        "小兔",
+        "兔子"
+      ],
+      "categories": [
+        "猎物",
+        "植食者"
+      ]
+    },
+    "鹿": {
+      "kind": "动物",
+      "aliases": [
+        "鹿",
+        "小鹿"
+      ],
+      "categories": [
+        "猎物",
+        "植食者"
+      ]
+    },
+    "鼠": {
+      "kind": "动物",
+      "aliases": [
+        "鼠",
+        "老鼠"
+      ],
+      "categories": [
+        "猎物",
+        "杂食者"
+      ]
+    },
+    "猫": {
+      "kind": "动物",
+      "aliases": [
+        "猫",
+        "小猫"
+      ],
+      "categories": [
+        "捕食者"
+      ]
+    },
+    "鱼": {
+      "kind": "动物",
+      "aliases": [
+        "鱼",
+        "小鱼"
+      ],
+      "categories": [
+        "猎物"
+      ]
+    },
+    "强壮": {
+      "kind": "属性",
+      "aliases": [
+        "强壮"
+      ]
+    },
+    "敏捷": {
+      "kind": "属性",
+      "aliases": [
+        "敏捷"
+      ]
+    },
+    "温顺": {
+      "kind": "属性",
+      "aliases": [
+        "温顺"
+      ]
+    },
+    "胆小": {
+      "kind": "属性",
+      "aliases": [
+        "胆小"
+      ]
+    },
+    "可爱": {
+      "kind": "属性",
+      "aliases": [
+        "可爱"
+      ]
+    },
+    "凶猛": {
+      "kind": "属性",
+      "aliases": [
+        "凶猛"
+      ]
+    },
+    "吃": {
+      "kind": "relation"
+    },
+    "追": {
+      "kind": "relation"
+    },
+    "赶": {
+      "kind": "relation"
+    },
+    "抓": {
+      "kind": "relation"
+    },
+    "类型": {
+      "kind": "relation"
+    },
+    "属于": {
+      "kind": "relation"
+    },
+    "具有": {
+      "kind": "relation"
+    },
+    "动物": {
+      "kind": "entity"
+    },
+    "植物": {
+      "kind": "entity"
+    },
+    "食物": {
+      "kind": "entity"
+    },
+    "植食者": {
+      "kind": "entity"
+    }
+  },
+  "relations": {
+    "吃": {
+      "description": "取食关系。"
+    },
+    "追": {
+      "description": "追逐关系。"
+    },
+    "赶": {
+      "description": "驱赶关系。"
+    },
+    "抓": {
+      "description": "捕捉关系。"
+    },
+    "类型": {
+      "description": "实体的 MCS 基本类型。"
+    },
+    "属于": {
+      "description": "动物所属的 MCS 功能角色。"
+    },
+    "具有": {
+      "description": "动物具有的审定描述属性。"
+    }
+  },
+  "direct_evidence": [
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "羊"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:001",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:001"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:002",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:002"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "牛"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:003",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:003"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:004",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:004"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:005",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:005"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "虫"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:006",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:006"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:007",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:007"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:008",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:008"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:009",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:009"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "虫"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:010",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:010"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:011",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:011"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:012",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:012"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:013",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:013"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:014",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:014"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:015",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:015"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:016",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:016"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:017",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:017"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:018",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:018"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "追",
+        "object": "羊"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:019",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:019"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "追",
+        "object": "鸡"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:020",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:020"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "追",
+        "object": "牛"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:021",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:021"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "追",
+        "object": "鸡"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:022",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:022"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "追",
+        "object": "虫"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:023",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:023"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "追",
+        "object": "鸡"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:024",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:024"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "追",
+        "object": "虫"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:025",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:025"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "抓",
+        "object": "羊"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:026",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:026"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "抓",
+        "object": "鸡"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:027",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:027"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "抓",
+        "object": "鸡"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:028",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:028"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "抓",
+        "object": "虫"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:029",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:029"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "抓",
+        "object": "鸡"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:030",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:030"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "抓",
+        "object": "虫"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:031",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:031"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "赶",
+        "object": "羊"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:032",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:032"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "赶",
+        "object": "鸡"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:033",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:033"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "吃",
+        "object": "鼠"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:034",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:034"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "吃",
+        "object": "鱼"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:035",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:035"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "兔"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:036",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:036"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "鼠"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:037",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:037"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "兔"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:038",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:038"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "鹿"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:039",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:039"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:040",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:040"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:041",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:041"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:042",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:042"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:043",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:043"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:044",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:044"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:045",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:045"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "抓",
+        "object": "鼠"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:046",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:046"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "追",
+        "object": "鼠"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:047",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:047"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "抓",
+        "object": "鱼"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:048",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:048"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "追",
+        "object": "鹿"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:049",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:049"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "抓",
+        "object": "鹿"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:050",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:050"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "追",
+        "object": "兔"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:051",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:051"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "追",
+        "object": "兔"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:052",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:052"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "抓",
+        "object": "兔"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:053",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:053"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "追",
+        "object": "鼠"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:054",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:054"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "追",
+        "object": "兔"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:055",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:055"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "具有",
+        "object": "强壮"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:056",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:056"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "具有",
+        "object": "凶猛"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:057",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:057"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "具有",
+        "object": "强壮"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:058",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:058"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "具有",
+        "object": "强壮"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:059",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:059"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "具有",
+        "object": "敏捷"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:060",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:060"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "具有",
+        "object": "可爱"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:061",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:061"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "具有",
+        "object": "敏捷"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:062",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:062"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "具有",
+        "object": "温顺"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:063",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:063"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "具有",
+        "object": "胆小"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:064",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:064"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "具有",
+        "object": "可爱"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:065",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:065"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "具有",
+        "object": "敏捷"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:066",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:066"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "具有",
+        "object": "温顺"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:067",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:067"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "具有",
+        "object": "温顺"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:068",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:068"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "具有",
+        "object": "胆小"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:069",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:069"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "具有",
+        "object": "敏捷"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:070",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:070"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:071",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:071"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:072",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:072"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:073",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:073"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:074",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:074"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:075",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:075"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:076",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:076"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:077",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:077"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "草",
+        "relation": "类型",
+        "object": "植物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:078",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:078"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "麦",
+        "relation": "类型",
+        "object": "植物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:079",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:079"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "肉",
+        "relation": "类型",
+        "object": "食物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:080",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:080"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:081",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:081"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:082",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:082"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:083",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:083"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:084",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:084"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鱼",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:085",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:085"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "属于",
+        "object": "植食者"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:086",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:086"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "属于",
+        "object": "植食者"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:087",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:087"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "属于",
+        "object": "植食者"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:088",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:088"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "属于",
+        "object": "植食者"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:089",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:089"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "属于",
+        "object": "植食者"
+      },
+      "value": true,
+      "kind": "direct",
+      "source_id": "mcs_kb:positive_facts:090",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:positive_facts:090"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:001",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:001"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:002",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:002"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "狐"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:003",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:003"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "狗"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:004",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:004"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:005",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:005"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:006",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:006"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "狐"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:007",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:007"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "狗"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:008",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:008"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:009",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:009"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:010",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:010"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:011",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:011"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "狐"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:012",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:012"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "狗"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:013",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:013"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:014",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:014"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:015",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:015"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "羊"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:016",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:016"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:017",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:017"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:018",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:018"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:019",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:019"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:020",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:020"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:021",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:021"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:022",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:022"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:023",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:023"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:024",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:024"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:025",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:025"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:026",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:026"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "草",
+        "relation": "吃",
+        "object": "羊"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:027",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:027"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "麦",
+        "relation": "吃",
+        "object": "虫"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:028",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:028"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "肉",
+        "relation": "吃",
+        "object": "狗"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:029",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:029"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "追",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:030",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:030"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "抓",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:031",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:031"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "草",
+        "relation": "追",
+        "object": "羊"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:032",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:032"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:033",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:033"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:034",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:034"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:035",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:035"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:036",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:036"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:037",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:037"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鱼",
+        "relation": "吃",
+        "object": "猫"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:038",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:038"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:039",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:039"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:040",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:040"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "追",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:041",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:041"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "追",
+        "object": "虎"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:042",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:042"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "具有",
+        "object": "凶猛"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:043",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:043"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "具有",
+        "object": "凶猛"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:044",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:044"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "具有",
+        "object": "凶猛"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:045",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:045"
+      ],
+      "depth": 0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "具有",
+        "object": "强壮"
+      },
+      "value": false,
+      "kind": "direct",
+      "source_id": "mcs_kb:negative_facts:046",
+      "rule_id": null,
+      "premises": [],
+      "rule_path": [],
+      "source_ids": [
+        "mcs_kb:negative_facts:046"
+      ],
+      "depth": 0
+    }
+  ],
+  "rules": [
+    {
+      "rule_id": "predator_from_eating_animal",
+      "head": {
+        "subject": "?x",
+        "relation": "属于",
+        "object": "捕食者"
+      },
+      "body": [
+        {
+          "subject": "?x",
+          "relation": "吃",
+          "object": "?y"
+        },
+        {
+          "subject": "?y",
+          "relation": "类型",
+          "object": "动物"
+        }
+      ]
+    },
+    {
+      "rule_id": "prey_from_being_eaten",
+      "head": {
+        "subject": "?x",
+        "relation": "属于",
+        "object": "猎物"
+      },
+      "body": [
+        {
+          "subject": "?y",
+          "relation": "吃",
+          "object": "?x"
+        },
+        {
+          "subject": "?x",
+          "relation": "类型",
+          "object": "动物"
+        }
+      ]
+    },
+    {
+      "rule_id": "omnivore_from_plant_and_animal",
+      "head": {
+        "subject": "?x",
+        "relation": "属于",
+        "object": "杂食者"
+      },
+      "body": [
+        {
+          "subject": "?x",
+          "relation": "吃",
+          "object": "?y"
+        },
+        {
+          "subject": "?y",
+          "relation": "类型",
+          "object": "植物"
+        },
+        {
+          "subject": "?x",
+          "relation": "吃",
+          "object": "?z"
+        },
+        {
+          "subject": "?z",
+          "relation": "类型",
+          "object": "动物"
+        }
+      ]
+    },
+    {
+      "rule_id": "omnivore_from_plant_and_food",
+      "head": {
+        "subject": "?x",
+        "relation": "属于",
+        "object": "杂食者"
+      },
+      "body": [
+        {
+          "subject": "?x",
+          "relation": "吃",
+          "object": "?y"
+        },
+        {
+          "subject": "?y",
+          "relation": "类型",
+          "object": "植物"
+        },
+        {
+          "subject": "?x",
+          "relation": "吃",
+          "object": "?z"
+        },
+        {
+          "subject": "?z",
+          "relation": "类型",
+          "object": "食物"
+        }
+      ]
+    }
+  ],
+  "associations": [
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "羊"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "牛"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "虫"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "虫"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "追",
+        "object": "羊"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "追",
+        "object": "鸡"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "追",
+        "object": "牛"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "追",
+        "object": "鸡"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "追",
+        "object": "虫"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "追",
+        "object": "鸡"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "追",
+        "object": "虫"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "抓",
+        "object": "羊"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "抓",
+        "object": "鸡"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "抓",
+        "object": "鸡"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "抓",
+        "object": "虫"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "抓",
+        "object": "鸡"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "抓",
+        "object": "虫"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "赶",
+        "object": "羊"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "赶",
+        "object": "鸡"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "吃",
+        "object": "鼠"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "吃",
+        "object": "鱼"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "兔"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "鼠"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "兔"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "鹿"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "抓",
+        "object": "鼠"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "追",
+        "object": "鼠"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "抓",
+        "object": "鱼"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "追",
+        "object": "鹿"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "抓",
+        "object": "鹿"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "追",
+        "object": "兔"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "追",
+        "object": "兔"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "抓",
+        "object": "兔"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "追",
+        "object": "鼠"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "追",
+        "object": "兔"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "具有",
+        "object": "强壮"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "具有",
+        "object": "凶猛"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "具有",
+        "object": "强壮"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "具有",
+        "object": "强壮"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "具有",
+        "object": "敏捷"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "具有",
+        "object": "可爱"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "具有",
+        "object": "敏捷"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "具有",
+        "object": "温顺"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "具有",
+        "object": "胆小"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "具有",
+        "object": "可爱"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "具有",
+        "object": "敏捷"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "具有",
+        "object": "温顺"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "具有",
+        "object": "温顺"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "具有",
+        "object": "胆小"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "具有",
+        "object": "敏捷"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "草",
+        "relation": "类型",
+        "object": "植物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "麦",
+        "relation": "类型",
+        "object": "植物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "肉",
+        "relation": "类型",
+        "object": "食物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鱼",
+        "relation": "类型",
+        "object": "动物"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "属于",
+        "object": "植食者"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "属于",
+        "object": "植食者"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "属于",
+        "object": "植食者"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "属于",
+        "object": "植食者"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "属于",
+        "object": "植食者"
+      },
+      "value": true,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "狐"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虎",
+        "relation": "吃",
+        "object": "狗"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "狐"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "狗"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狐",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "狐"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "狗"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "狗",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "羊"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鸡",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "吃",
+        "object": "鸡"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "虫",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "草",
+        "relation": "吃",
+        "object": "羊"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "麦",
+        "relation": "吃",
+        "object": "虫"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "肉",
+        "relation": "吃",
+        "object": "狗"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "追",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "牛",
+        "relation": "抓",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "草",
+        "relation": "追",
+        "object": "羊"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "吃",
+        "object": "肉"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "吃",
+        "object": "草"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "猫",
+        "relation": "吃",
+        "object": "麦"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鱼",
+        "relation": "吃",
+        "object": "猫"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "吃",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "追",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "追",
+        "object": "虎"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "羊",
+        "relation": "具有",
+        "object": "凶猛"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "兔",
+        "relation": "具有",
+        "object": "凶猛"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鹿",
+        "relation": "具有",
+        "object": "凶猛"
+      },
+      "value": false,
+      "weight": 1.0
+    },
+    {
+      "triple": {
+        "subject": "鼠",
+        "relation": "具有",
+        "object": "强壮"
+      },
+      "value": false,
+      "weight": 1.0
+    }
+  ]
+}

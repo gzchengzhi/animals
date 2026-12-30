@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "name": "Mini Chinese Language System 小动物领域知识库",
+  "description": "用于微型语言模型教学与研究的封闭式小动物生态系统。这里的事实是人工审定的 MCS 教学设定，不是对现实动物食性的完整描述。",
+  "conventions": {
+    "positive": "positive_facts 中的三元组在 MCS 内为真，可用于生成陈述语料和问答标准答案。",
+    "negative": "negative_facts 中的三元组在 MCS 内明确为假，可用于否定判断、错误前提纠正和偏好数据构造。",
+    "unknown": "没有出现在任一事实列表中的三元组均为未收录，不能自动当作否定事实。",
+    "roles": "捕食者、猎物、植食者和杂食者是本系统内的功能角色，不是完整的生物学分类。",
+    "states": "肥和饿是动物的临时状态，不适用于植物或食物，也不应生成为永久类别属性。"
+  },
+  "revision_notes": [
+    "取消捕食者、猎物和动词之间的全连接随机组合，所有关系句必须来自人工审定的肯定事实。",
+    "删除狐吃狐、狗吃狗等同种捕食，以及未审定的捕食者相互捕食。",
+    "鸡不再被简单归为植食者；根据其 MCS 食性事实归为杂食者。",
+    "肥和饿只允许修饰动物，禁止生成草饿、肉肥等语义异常句。",
+    "frequency_weight 只控制教学语料中的采样频率，不改变事实真值。"
+  ],
+  "kinds": [
+    "动物",
+    "植物",
+    "食物"
+  ],
+  "categories": {
+    "捕食者": "在 MCS 中至少捕食一种其他动物的动物。",
+    "猎物": "在 MCS 中至少被一种其他动物捕食的动物。",
+    "植食者": "在 MCS 中只取食植物的动物。",
+    "杂食者": "在 MCS 中既取食植物又取食其他动物的动物。"
+  },
+  "entities": {
+    "虎": {
+      "aliases": ["虎", "老虎"],
+      "kind": "动物",
+      "categories": ["捕食者"]
+    },
+    "狐": {
+      "aliases": ["狐", "狐狸"],
+      "kind": "动物",
+      "categories": ["捕食者"]
+    },
+    "狗": {
+      "aliases": ["狗", "小狗"],
+      "kind": "动物",
+      "categories": ["捕食者"]
+    },
+    "鸡": {
+      "aliases": ["鸡", "小鸡"],
+      "kind": "动物",
+      "categories": ["猎物", "杂食者"]
+    },
+    "羊": {
+      "aliases": ["羊", "小羊"],
+      "kind": "动物",
+      "categories": ["猎物", "植食者"]
+    },
+    "牛": {
+      "aliases": ["牛", "小牛"],
+      "kind": "动物",
+      "categories": ["猎物", "植食者"]
+    },
+    "虫": {
+      "aliases": ["虫", "虫子"],
+      "kind": "动物",
+      "categories": ["猎物", "植食者"]
+    },
+    "草": {
+      "aliases": ["草", "青草"],
+      "kind": "植物",
+      "categories": []
+    },
+    "麦": {
+      "aliases": ["麦", "麦子"],
+      "kind": "植物",
+      "categories": []
+    },
+    "肉": {
+      "aliases": ["肉", "肉类"],
+      "kind": "食物",
+      "categories": []
+    }
+  },
+  "relations": {
+    "吃": {
+      "description": "取食关系。",
+      "subject_kinds": ["动物"],
+      "object_kinds": ["动物", "植物", "食物"]
+    },
+    "追": {
+      "description": "追逐关系。",
+      "subject_kinds": ["动物"],
+      "object_kinds": ["动物"]
+    },
+    "赶": {
+      "description": "驱赶关系。",
+      "subject_kinds": ["动物"],
+      "object_kinds": ["动物"]
+    },
+    "抓": {
+      "description": "捕捉关系。",
+      "subject_kinds": ["动物"],
+      "object_kinds": ["动物"]
+    }
+  },
+  "states": {
+    "肥": {
+      "description": "动物体态的临时状态。",
+      "applies_to_kinds": ["动物"],
+      "attributive_template": "肥{entity}",
+      "predicative_template": "{entity}很肥。"
+    },
+    "饿": {
+      "description": "动物饥饿的临时状态。",
+      "applies_to_kinds": ["动物"],
+      "attributive_template": "饿{entity}",
+      "predicative_template": "{entity}饿了。"
+    }
+  },
+  "positive_facts": [
+    {"subject": "虎", "relation": "吃", "object": "羊", "frequency_weight": 5},
+    {"subject": "虎", "relation": "吃", "object": "鸡", "frequency_weight": 4},
+    {"subject": "虎", "relation": "吃", "object": "牛", "frequency_weight": 3},
+    {"subject": "虎", "relation": "吃", "object": "肉", "frequency_weight": 3},
+    {"subject": "狐", "relation": "吃", "object": "鸡", "frequency_weight": 4},
+    {"subject": "狐", "relation": "吃", "object": "虫", "frequency_weight": 3},
+    {"subject": "狐", "relation": "吃", "object": "肉", "frequency_weight": 2},
+    {"subject": "狗", "relation": "吃", "object": "鸡", "frequency_weight": 3},
+    {"subject": "狗", "relation": "吃", "object": "肉", "frequency_weight": 4},
+    {"subject": "鸡", "relation": "吃", "object": "虫", "frequency_weight": 4},
+    {"subject": "鸡", "relation": "吃", "object": "麦", "frequency_weight": 4},
+    {"subject": "鸡", "relation": "吃", "object": "草", "frequency_weight": 2},
+    {"subject": "羊", "relation": "吃", "object": "草", "frequency_weight": 5},
+    {"subject": "羊", "relation": "吃", "object": "麦", "frequency_weight": 3},
+    {"subject": "牛", "relation": "吃", "object": "草", "frequency_weight": 5},
+    {"subject": "牛", "relation": "吃", "object": "麦", "frequency_weight": 3},
+    {"subject": "虫", "relation": "吃", "object": "草", "frequency_weight": 3},
+    {"subject": "虫", "relation": "吃", "object": "麦", "frequency_weight": 2},
+
+    {"subject": "虎", "relation": "追", "object": "羊", "frequency_weight": 4},
+    {"subject": "虎", "relation": "追", "object": "鸡", "frequency_weight": 3},
+    {"subject": "虎", "relation": "追", "object": "牛", "frequency_weight": 2},
+    {"subject": "狐", "relation": "追", "object": "鸡", "frequency_weight": 3},
+    {"subject": "狐", "relation": "追", "object": "虫", "frequency_weight": 2},
+    {"subject": "狗", "relation": "追", "object": "鸡", "frequency_weight": 3},
+    {"subject": "鸡", "relation": "追", "object": "虫", "frequency_weight": 2},
+
+    {"subject": "虎", "relation": "抓", "object": "羊", "frequency_weight": 3},
+    {"subject": "虎", "relation": "抓", "object": "鸡", "frequency_weight": 3},
+    {"subject": "狐", "relation": "抓", "object": "鸡", "frequency_weight": 3},
+    {"subject": "狐", "relation": "抓", "object": "虫", "frequency_weight": 2},
+    {"subject": "狗", "relation": "抓", "object": "鸡", "frequency_weight": 2},
+    {"subject": "鸡", "relation": "抓", "object": "虫", "frequency_weight": 2},
+
+    {"subject": "狗", "relation": "赶", "object": "羊", "frequency_weight": 3},
+    {"subject": "狗", "relation": "赶", "object": "鸡", "frequency_weight": 2}
+  ],
+  "negative_facts": [
+    {"subject": "虎", "relation": "吃", "object": "草"},
+    {"subject": "虎", "relation": "吃", "object": "麦"},
+    {"subject": "虎", "relation": "吃", "object": "狐"},
+    {"subject": "虎", "relation": "吃", "object": "狗"},
+    {"subject": "狐", "relation": "吃", "object": "草"},
+    {"subject": "狐", "relation": "吃", "object": "麦"},
+    {"subject": "狐", "relation": "吃", "object": "狐"},
+    {"subject": "狐", "relation": "吃", "object": "狗"},
+    {"subject": "狐", "relation": "吃", "object": "虎"},
+    {"subject": "狗", "relation": "吃", "object": "草"},
+    {"subject": "狗", "relation": "吃", "object": "麦"},
+    {"subject": "狗", "relation": "吃", "object": "狐"},
+    {"subject": "狗", "relation": "吃", "object": "狗"},
+    {"subject": "狗", "relation": "吃", "object": "虎"},
+    {"subject": "鸡", "relation": "吃", "object": "虎"},
+    {"subject": "鸡", "relation": "吃", "object": "羊"},
+    {"subject": "鸡", "relation": "吃", "object": "肉"},
+    {"subject": "羊", "relation": "吃", "object": "虎"},
+    {"subject": "羊", "relation": "吃", "object": "鸡"},
+    {"subject": "羊", "relation": "吃", "object": "肉"},
+    {"subject": "牛", "relation": "吃", "object": "虎"},
+    {"subject": "牛", "relation": "吃", "object": "鸡"},
+    {"subject": "牛", "relation": "吃", "object": "肉"},
+    {"subject": "虫", "relation": "吃", "object": "虎"},
+    {"subject": "虫", "relation": "吃", "object": "鸡"},
+    {"subject": "虫", "relation": "吃", "object": "肉"},
+    {"subject": "草", "relation": "吃", "object": "羊"},
+    {"subject": "麦", "relation": "吃", "object": "虫"},
+    {"subject": "肉", "relation": "吃", "object": "狗"},
+    {"subject": "羊", "relation": "追", "object": "虎"},
+    {"subject": "牛", "relation": "抓", "object": "虎"},
+    {"subject": "草", "relation": "追", "object": "羊"}
+  ]
+}

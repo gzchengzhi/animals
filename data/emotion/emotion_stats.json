@@ -1,0 +1,20 @@
+{
+  "source_questions": 139,
+  "reaction_specs": 287,
+  "splits": {
+    "train": 513,
+    "validation": 177,
+    "test": 171
+  },
+  "emotions": {
+    "fear": 117,
+    "joy": 228,
+    "neutral": 207,
+    "praise": 36,
+    "surprise": 273
+  },
+  "vocab_size": 175,
+  "block_size": 256,
+  "max_model_input_tokens": 116,
+  "split_policy": "按 question_group 切分，同一问题的反应和措辞变体不跨集合"
+}

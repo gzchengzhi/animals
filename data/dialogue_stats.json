@@ -1,0 +1,224 @@
+{
+  "dialogues_before_balancing": 510,
+  "dialogues": 345,
+  "grounded_dialogues": 755,
+  "grounded_turn_examples": 655,
+  "context_reading_examples": 100,
+  "grounded_supervision": "last_assistant_only",
+  "max_facts_per_example": 4,
+  "unique_rendered_texts": 345,
+  "assistant_turns": 655,
+  "single_turn_dialogues": 35,
+  "splits": {
+    "train": 207,
+    "validation": 69,
+    "test": 69
+  },
+  "grounded_splits": {
+    "train": 453,
+    "validation": 151,
+    "test": 151
+  },
+  "intents_before_balancing": {
+    "action_coreference": 30,
+    "category_explanation": 55,
+    "diet_comparison": 5,
+    "diet_coreference": 35,
+    "direct_diet": 35,
+    "false_premise_correction": 130,
+    "positive_fact_check": 90,
+    "reverse_diet_query": 35,
+    "state_action": 20,
+    "unknown_entity": 5,
+    "unknown_relation": 70
+  },
+  "intents": {
+    "action_coreference": 30,
+    "category_explanation": 40,
+    "diet_comparison": 5,
+    "diet_coreference": 35,
+    "direct_diet": 35,
+    "false_premise_correction": 50,
+    "positive_fact_check": 50,
+    "reverse_diet_query": 35,
+    "state_action": 20,
+    "unknown_entity": 5,
+    "unknown_relation": 40
+  },
+  "template_groups": 55,
+  "template_group_assignments": {
+    "action_coreference": {
+      "test": [
+        "action_coreference_v1"
+      ],
+      "validation": [
+        "action_coreference_v0"
+      ],
+      "train": [
+        "action_coreference_v3",
+        "action_coreference_v2",
+        "action_coreference_v4"
+      ]
+    },
+    "category_explanation": {
+      "test": [
+        "category_explanation_v0"
+      ],
+      "validation": [
+        "category_explanation_v1"
+      ],
+      "train": [
+        "category_explanation_v4",
+        "category_explanation_v3",
+        "category_explanation_v2"
+      ]
+    },
+    "diet_comparison": {
+      "test": [
+        "diet_comparison_v1"
+      ],
+      "validation": [
+        "diet_comparison_v0"
+      ],
+      "train": [
+        "diet_comparison_v4",
+        "diet_comparison_v3",
+        "diet_comparison_v2"
+      ]
+    },
+    "diet_coreference": {
+      "test": [
+        "diet_coreference_v3"
+      ],
+      "validation": [
+        "diet_coreference_v4"
+      ],
+      "train": [
+        "diet_coreference_v1",
+        "diet_coreference_v0",
+        "diet_coreference_v2"
+      ]
+    },
+    "direct_diet": {
+      "test": [
+        "direct_diet_v4"
+      ],
+      "validation": [
+        "direct_diet_v3"
+      ],
+      "train": [
+        "direct_diet_v1",
+        "direct_diet_v2",
+        "direct_diet_v0"
+      ]
+    },
+    "false_premise_correction": {
+      "test": [
+        "false_premise_correction_v4"
+      ],
+      "validation": [
+        "false_premise_correction_v3"
+      ],
+      "train": [
+        "false_premise_correction_v1",
+        "false_premise_correction_v0",
+        "false_premise_correction_v2"
+      ]
+    },
+    "positive_fact_check": {
+      "test": [
+        "positive_fact_check_v2"
+      ],
+      "validation": [
+        "positive_fact_check_v4"
+      ],
+      "train": [
+        "positive_fact_check_v0",
+        "positive_fact_check_v1",
+        "positive_fact_check_v3"
+      ]
+    },
+    "reverse_diet_query": {
+      "test": [
+        "reverse_diet_query_v0"
+      ],
+      "validation": [
+        "reverse_diet_query_v1"
+      ],
+      "train": [
+        "reverse_diet_query_v2",
+        "reverse_diet_query_v3",
+        "reverse_diet_query_v4"
+      ]
+    },
+    "state_action": {
+      "test": [
+        "state_action_v4"
+      ],
+      "validation": [
+        "state_action_v3"
+      ],
+      "train": [
+        "state_action_v2",
+        "state_action_v0",
+        "state_action_v1"
+      ]
+    },
+    "unknown_entity": {
+      "test": [
+        "unknown_entity_v1"
+      ],
+      "validation": [
+        "unknown_entity_v4"
+      ],
+      "train": [
+        "unknown_entity_v2",
+        "unknown_entity_v3",
+        "unknown_entity_v0"
+      ]
+    },
+    "unknown_relation": {
+      "test": [
+        "unknown_relation_v3"
+      ],
+      "validation": [
+        "unknown_relation_v2"
+      ],
+      "train": [
+        "unknown_relation_v4",
+        "unknown_relation_v1",
+        "unknown_relation_v0"
+      ]
+    }
+  },
+  "context_reading_assignments": {
+    "context_reading": {
+      "test": [
+        "context_reading_v1"
+      ],
+      "validation": [
+        "context_reading_v2"
+      ],
+      "train": [
+        "context_reading_v3",
+        "context_reading_v0",
+        "context_reading_v4"
+      ]
+    }
+  },
+  "intent_group_quotas": {
+    "diet_coreference": 7,
+    "false_premise_correction": 10,
+    "category_explanation": 8,
+    "unknown_entity": 1,
+    "unknown_relation": 8,
+    "reverse_diet_query": 7,
+    "action_coreference": 6,
+    "state_action": 4,
+    "diet_comparison": 1,
+    "direct_diet": 7,
+    "positive_fact_check": 10,
+    "context_reading": 20
+  },
+  "seed": 1337
+}

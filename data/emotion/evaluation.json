@@ -1,0 +1,552 @@
+{
+  "checkpoint": "checkpoints/mcs_emotion_verbalizer.pt",
+  "split": "按问题隔离的 test；每个问题—反应组合取 variant 0",
+  "unique_reaction_cases": 57,
+  "accepted": 39,
+  "fallback": 18,
+  "acceptance_rate": 0.6842,
+  "final_answers_valid": 57,
+  "by_emotion": {
+    "fear": {
+      "total": 6,
+      "accepted": 5,
+      "fallback": 1
+    },
+    "joy": {
+      "total": 16,
+      "fallback": 6,
+      "accepted": 10
+    },
+    "neutral": {
+      "total": 13,
+      "accepted": 8,
+      "fallback": 5
+    },
+    "praise": {
+      "total": 4,
+      "fallback": 2,
+      "accepted": 2
+    },
+    "surprise": {
+      "total": 18,
+      "accepted": 14,
+      "fallback": 4
+    }
+  },
+  "note": "通过表示事实约束和反应词约束均满足；自然度仍需结合候选文本人工判断。",
+  "examples": [
+    {
+      "question": "老虎吃肉类吗？",
+      "stimulus": "普通事实",
+      "emotion": "neutral",
+      "candidate": "老虎吃肉类。",
+      "accepted": true,
+      "final": "老虎吃肉类。",
+      "canonical": "老虎吃肉类。"
+    },
+    {
+      "question": "老虎吃肉类吗？",
+      "stimulus": "普通事实",
+      "emotion": "surprise",
+      "candidate": "哇，老虎吃肉类！",
+      "accepted": true,
+      "final": "哇，老虎吃肉类！",
+      "canonical": "哇，老虎吃肉类！"
+    },
+    {
+      "question": "小羊吃青草吗？",
+      "stimulus": "普通事实",
+      "emotion": "neutral",
+      "candidate": "小羊吃青草。",
+      "accepted": true,
+      "final": "小羊吃青草。",
+      "canonical": "小羊吃青草。"
+    },
+    {
+      "question": "小羊吃青草吗？",
+      "stimulus": "普通事实",
+      "emotion": "surprise",
+      "candidate": "哇，小羊吃青草！",
+      "accepted": true,
+      "final": "哇，小羊吃青草！",
+      "canonical": "哇，小羊吃青草！"
+    },
+    {
+      "question": "小羊吃麦子吗？",
+      "stimulus": "普通事实",
+      "emotion": "neutral",
+      "candidate": "小羊吃麦子。",
+      "accepted": true,
+      "final": "小羊吃麦子。",
+      "canonical": "小羊吃麦子。"
+    },
+    {
+      "question": "小羊吃麦子吗？",
+      "stimulus": "普通事实",
+      "emotion": "surprise",
+      "candidate": "哇，小羊吃麦子！",
+      "accepted": true,
+      "final": "哇，小羊吃麦子！",
+      "canonical": "哇，小羊吃麦子！"
+    },
+    {
+      "question": "老虎追小鸡吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "fear",
+      "candidate": "呀，老虎追小鸡，真有点可怕！",
+      "accepted": true,
+      "final": "呀，老虎追小鸡，真有点可怕！",
+      "canonical": "呀，老虎追小鸡，真有点可怕！"
+    },
+    {
+      "question": "老虎追小鸡吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "surprise",
+      "candidate": "哇，老虎追小鸡！",
+      "accepted": true,
+      "final": "哇，老虎追小鸡！",
+      "canonical": "哇，老虎追小鸡！"
+    },
+    {
+      "question": "小猫吃老鼠吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "fear",
+      "candidate": "啊，小猫吃老鼠，听起来真吓人！",
+      "accepted": true,
+      "final": "啊，小猫吃老鼠，听起来真吓人！",
+      "canonical": "呀，小猫吃老鼠，真有点可怕！"
+    },
+    {
+      "question": "小猫吃老鼠吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "surprise",
+      "candidate": "哇，小猫吃老鼠！",
+      "accepted": true,
+      "final": "哇，小猫吃老鼠！",
+      "canonical": "哇，小猫吃老鼠！"
+    },
+    {
+      "question": "小猫吃小鱼吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "fear",
+      "candidate": "呀，小猫吃小猫，真有点可怕！",
+      "accepted": false,
+      "final": "呀，小猫吃小鱼，真有点可怕！",
+      "canonical": "呀，小猫吃小鱼，真有点可怕！"
+    },
+    {
+      "question": "小猫吃小鱼吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "surprise",
+      "candidate": "哇，小猫吃小猫！",
+      "accepted": false,
+      "final": "哇，小猫吃小鱼！",
+      "canonical": "哇，小猫吃小鱼！"
+    },
+    {
+      "question": "老虎抓小鹿吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "fear",
+      "candidate": "啊，老虎抓小鹿，听起来真吓人！",
+      "accepted": true,
+      "final": "啊，老虎抓小鹿，听起来真吓人！",
+      "canonical": "呀，老虎抓小鹿，真有点可怕！"
+    },
+    {
+      "question": "老虎抓小鹿吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "surprise",
+      "candidate": "哇，老虎抓小鹿！",
+      "accepted": true,
+      "final": "哇，老虎抓小鹿！",
+      "canonical": "哇，老虎抓小鹿！"
+    },
+    {
+      "question": "老虎追兔子吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "fear",
+      "candidate": "啊，老虎追兔子，听起来真吓人！",
+      "accepted": true,
+      "final": "啊，老虎追兔子，听起来真吓人！",
+      "canonical": "呀，老虎追兔子，真有点可怕！"
+    },
+    {
+      "question": "老虎追兔子吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "surprise",
+      "candidate": "哇，老虎追兔子！",
+      "accepted": true,
+      "final": "哇，老虎追兔子！",
+      "canonical": "哇，老虎追兔子！"
+    },
+    {
+      "question": "小狗追兔子吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "fear",
+      "candidate": "啊，小狗追兔子，听起来真吓人！",
+      "accepted": true,
+      "final": "啊，小狗追兔子，听起来真吓人！",
+      "canonical": "呀，小狗追兔子，真有点可怕！"
+    },
+    {
+      "question": "小狗追兔子吗？",
+      "stimulus": "捕食或追逐",
+      "emotion": "surprise",
+      "candidate": "哇，小狗追兔子！",
+      "accepted": true,
+      "final": "哇，小狗追兔子！",
+      "canonical": "哇，小狗追兔子！"
+    },
+    {
+      "question": "小牛强壮吗？",
+      "stimulus": "强大能力",
+      "emotion": "praise",
+      "candidate": "太厉害了，小牛是猎物！",
+      "accepted": false,
+      "final": "太厉害了，小牛很强壮！",
+      "canonical": "太厉害了，小牛很强壮！"
+    },
+    {
+      "question": "小牛强壮吗？",
+      "stimulus": "强大能力",
+      "emotion": "surprise",
+      "candidate": "哇，小牛是猎物！",
+      "accepted": false,
+      "final": "哇，小牛很强壮！",
+      "canonical": "哇，小牛很强壮！"
+    },
+    {
+      "question": "小牛强壮吗？",
+      "stimulus": "强大能力",
+      "emotion": "joy",
+      "candidate": "太好啦，小牛很敏捷！",
+      "accepted": false,
+      "final": "真好呀，小牛很强壮！",
+      "canonical": "真好呀，小牛很强壮！"
+    },
+    {
+      "question": "小狗强壮吗？",
+      "stimulus": "强大能力",
+      "emotion": "praise",
+      "candidate": "太厉害了，小狗很温顺！",
+      "accepted": false,
+      "final": "太厉害了，小狗很强壮！",
+      "canonical": "太厉害了，小狗很强壮！"
+    },
+    {
+      "question": "小狗强壮吗？",
+      "stimulus": "强大能力",
+      "emotion": "surprise",
+      "candidate": "哇，小狗很可爱！",
+      "accepted": false,
+      "final": "哇，小狗很强壮！",
+      "canonical": "哇，小狗很强壮！"
+    },
+    {
+      "question": "小狗强壮吗？",
+      "stimulus": "强大能力",
+      "emotion": "joy",
+      "candidate": "太好啦，小狗很温顺！",
+      "accepted": false,
+      "final": "真好呀，小狗很强壮！",
+      "canonical": "真好呀，小狗很强壮！"
+    },
+    {
+      "question": "兔子胆小吗？",
+      "stimulus": "脆弱属性",
+      "emotion": "neutral",
+      "candidate": "小猫很敏捷。",
+      "accepted": false,
+      "final": "兔子很胆小。",
+      "canonical": "兔子很胆小。"
+    },
+    {
+      "question": "小鹿敏捷吗？",
+      "stimulus": "灵巧能力",
+      "emotion": "praise",
+      "candidate": "太厉害了，小鹿很敏捷！",
+      "accepted": true,
+      "final": "太厉害了，小鹿很敏捷！",
+      "canonical": "太厉害了，小鹿很敏捷！"
+    },
+    {
+      "question": "小鹿敏捷吗？",
+      "stimulus": "灵巧能力",
+      "emotion": "surprise",
+      "candidate": "哇，小鹿很敏捷！",
+      "accepted": true,
+      "final": "哇，小鹿很敏捷！",
+      "canonical": "哇，小鹿很敏捷！"
+    },
+    {
+      "question": "小鹿敏捷吗？",
+      "stimulus": "灵巧能力",
+      "emotion": "joy",
+      "candidate": "太好啦，小鹿很敏捷！",
+      "accepted": true,
+      "final": "太好啦，小鹿很敏捷！",
+      "canonical": "真好呀，小鹿很敏捷！"
+    },
+    {
+      "question": "狐狸敏捷吗？",
+      "stimulus": "灵巧能力",
+      "emotion": "praise",
+      "candidate": "太厉害了，狐狸很敏捷！",
+      "accepted": true,
+      "final": "太厉害了，狐狸很敏捷！",
+      "canonical": "太厉害了，狐狸很敏捷！"
+    },
+    {
+      "question": "狐狸敏捷吗？",
+      "stimulus": "灵巧能力",
+      "emotion": "surprise",
+      "candidate": "哇，狐狸很敏捷！",
+      "accepted": true,
+      "final": "哇，狐狸很敏捷！",
+      "canonical": "哇，狐狸很敏捷！"
+    },
+    {
+      "question": "狐狸敏捷吗？",
+      "stimulus": "灵巧能力",
+      "emotion": "joy",
+      "candidate": "太好啦，狐狸很敏捷！",
+      "accepted": true,
+      "final": "太好啦，狐狸很敏捷！",
+      "canonical": "真好呀，狐狸很敏捷！"
+    },
+    {
+      "question": "小鸡吃小羊吗？",
+      "stimulus": "危险否定",
+      "emotion": "neutral",
+      "candidate": "小鸡不吃小鸡。",
+      "accepted": false,
+      "final": "小鸡不吃小羊。",
+      "canonical": "小鸡不吃小羊。"
+    },
+    {
+      "question": "小鸡吃小羊吗？",
+      "stimulus": "危险否定",
+      "emotion": "joy",
+      "candidate": "太好啦，小鸡不吃小鸡！",
+      "accepted": false,
+      "final": "真好呀，小鸡不吃小羊！",
+      "canonical": "真好呀，小鸡不吃小羊！"
+    },
+    {
+      "question": "小牛吃肉类吗？",
+      "stimulus": "危险否定",
+      "emotion": "neutral",
+      "candidate": "小牛不吃肉类。",
+      "accepted": true,
+      "final": "小牛不吃肉类。",
+      "canonical": "小牛不吃肉类。"
+    },
+    {
+      "question": "小牛吃肉类吗？",
+      "stimulus": "危险否定",
+      "emotion": "joy",
+      "candidate": "太好啦，小牛不吃肉类！",
+      "accepted": true,
+      "final": "太好啦，小牛不吃肉类！",
+      "canonical": "真好呀，小牛不吃肉类！"
+    },
+    {
+      "question": "青草吃小羊吗？",
+      "stimulus": "危险否定",
+      "emotion": "neutral",
+      "candidate": "小羊不吃小羊。",
+      "accepted": false,
+      "final": "青草不吃小羊。",
+      "canonical": "青草不吃小羊。"
+    },
+    {
+      "question": "青草吃小羊吗？",
+      "stimulus": "危险否定",
+      "emotion": "joy",
+      "candidate": "太好啦，小羊不吃青草！",
+      "accepted": false,
+      "final": "真好呀，青草不吃小羊！",
+      "canonical": "真好呀，青草不吃小羊！"
+    },
+    {
+      "question": "兔子吃肉类吗？",
+      "stimulus": "危险否定",
+      "emotion": "neutral",
+      "candidate": "兔子不吃肉类。",
+      "accepted": true,
+      "final": "兔子不吃肉类。",
+      "canonical": "兔子不吃肉类。"
+    },
+    {
+      "question": "兔子吃肉类吗？",
+      "stimulus": "危险否定",
+      "emotion": "joy",
+      "candidate": "太好啦，兔子不吃肉类！",
+      "accepted": true,
+      "final": "太好啦，兔子不吃肉类！",
+      "canonical": "真好呀，兔子不吃肉类！"
+    },
+    {
+      "question": "小猫吃青草吗？",
+      "stimulus": "危险否定",
+      "emotion": "neutral",
+      "candidate": "小猫不吃青草。",
+      "accepted": true,
+      "final": "小猫不吃青草。",
+      "canonical": "小猫不吃青草。"
+    },
+    {
+      "question": "小猫吃青草吗？",
+      "stimulus": "危险否定",
+      "emotion": "joy",
+      "candidate": "太好啦，小猫不吃青草！",
+      "accepted": true,
+      "final": "太好啦，小猫不吃青草！",
+      "canonical": "真好呀，小猫不吃青草！"
+    },
+    {
+      "question": "小鱼吃小猫吗？",
+      "stimulus": "危险否定",
+      "emotion": "neutral",
+      "candidate": "小鱼不吃小。",
+      "accepted": false,
+      "final": "小鱼不吃小猫。",
+      "canonical": "小鱼不吃小猫。"
+    },
+    {
+      "question": "小鱼吃小猫吗？",
+      "stimulus": "危险否定",
+      "emotion": "joy",
+      "candidate": "太好啦，小鱼不吃小鱼！",
+      "accepted": false,
+      "final": "真好呀，小鱼不吃小猫！",
+      "canonical": "真好呀，小鱼不吃小猫！"
+    },
+    {
+      "question": "兔子追老虎吗？",
+      "stimulus": "危险否定",
+      "emotion": "neutral",
+      "candidate": "兔子不会追老虎。",
+      "accepted": true,
+      "final": "兔子不会追老虎。",
+      "canonical": "兔子不会追老虎。"
+    },
+    {
+      "question": "兔子追老虎吗？",
+      "stimulus": "危险否定",
+      "emotion": "joy",
+      "candidate": "太好啦，兔子不会追老虎！",
+      "accepted": true,
+      "final": "太好啦，兔子不会追老虎！",
+      "canonical": "真好呀，兔子不会追老虎！"
+    },
+    {
+      "question": "兔子凶猛吗？",
+      "stimulus": "威胁解除",
+      "emotion": "joy",
+      "candidate": "太好啦，兔子不凶猛！",
+      "accepted": true,
+      "final": "太好啦，兔子不凶猛！",
+      "canonical": "真好呀，兔子不凶猛！"
+    },
+    {
+      "question": "兔子凶猛吗？",
+      "stimulus": "威胁解除",
+      "emotion": "surprise",
+      "candidate": "哇，兔子不凶猛！",
+      "accepted": true,
+      "final": "哇，兔子不凶猛！",
+      "canonical": "哇，兔子不凶猛！"
+    },
+    {
+      "question": "兔子凶猛吗？",
+      "stimulus": "威胁解除",
+      "emotion": "neutral",
+      "candidate": "兔子不凶猛。",
+      "accepted": true,
+      "final": "兔子不凶猛。",
+      "canonical": "兔子不凶猛。"
+    },
+    {
+      "question": "兔子是猎物吗？",
+      "stimulus": "类别发现",
+      "emotion": "surprise",
+      "candidate": "哇，兔子是猎物！",
+      "accepted": true,
+      "final": "哇，兔子是猎物！",
+      "canonical": "哇，兔子是猎物！"
+    },
+    {
+      "question": "兔子是猎物吗？",
+      "stimulus": "类别发现",
+      "emotion": "joy",
+      "candidate": "太好啦，兔子是猎物！",
+      "accepted": true,
+      "final": "太好啦，兔子是猎物！",
+      "canonical": "真好呀，兔子是猎物！"
+    },
+    {
+      "question": "小鹿是猎物吗？",
+      "stimulus": "类别发现",
+      "emotion": "surprise",
+      "candidate": "哇，小鹿是猎物！",
+      "accepted": true,
+      "final": "哇，小鹿是猎物！",
+      "canonical": "哇，小鹿是猎物！"
+    },
+    {
+      "question": "小鹿是猎物吗？",
+      "stimulus": "类别发现",
+      "emotion": "joy",
+      "candidate": "太好啦，小鹿是猎物！",
+      "accepted": true,
+      "final": "太好啦，小鹿是猎物！",
+      "canonical": "真好呀，小鹿是猎物！"
+    },
+    {
+      "question": "小鹿是植食者吗？",
+      "stimulus": "类别发现",
+      "emotion": "surprise",
+      "candidate": "哇，小鹿是植食者！",
+      "accepted": true,
+      "final": "哇，小鹿是植食者！",
+      "canonical": "哇，小鹿是植食者！"
+    },
+    {
+      "question": "小鹿是植食者吗？",
+      "stimulus": "类别发现",
+      "emotion": "joy",
+      "candidate": "太好啦，小鹿是植食者！",
+      "accepted": true,
+      "final": "太好啦，小鹿是植食者！",
+      "canonical": "真好呀，小鹿是植食者！"
+    },
+    {
+      "question": "小猫是捕食者吗？",
+      "stimulus": "类别发现",
+      "emotion": "surprise",
+      "candidate": "哇，小猫是杂食者！",
+      "accepted": false,
+      "final": "哇，小猫是捕食者！",
+      "canonical": "哇，小猫是捕食者！"
+    },
+    {
+      "question": "小猫是捕食者吗？",
+      "stimulus": "类别发现",
+      "emotion": "joy",
+      "candidate": "太好啦，小猫是杂食者！",
+      "accepted": false,
+      "final": "真好呀，小猫是捕食者！",
+      "canonical": "真好呀，小猫是捕食者！"
+    },
+    {
+      "question": "小鱼是植食者吗？",
+      "stimulus": "信息空缺",
+      "emotion": "neutral",
+      "candidate": "知识库没有记录小。",
+      "accepted": false,
+      "final": "知识库没有记录小鱼是否属于植食者。",
+      "canonical": "知识库没有记录小鱼是否属于植食者。"
+    }
+  ]
+}

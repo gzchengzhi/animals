@@ -1,0 +1,558 @@
+{
+  "checkpoint": "checkpoints/mcs_expanded_verbalizer.pt",
+  "split": "test",
+  "unique_questions": 62,
+  "accepted": 52,
+  "fallback": 10,
+  "acceptance_rate": 0.8387,
+  "final_answers_valid": 62,
+  "by_intent": {
+    "action": {
+      "total": 4,
+      "accepted": 4
+    },
+    "attribute": {
+      "total": 5,
+      "accepted": 4,
+      "fallback": 1
+    },
+    "binary": {
+      "total": 23,
+      "accepted": 23
+    },
+    "category": {
+      "total": 3,
+      "accepted": 3
+    },
+    "description": {
+      "total": 2,
+      "fallback": 1,
+      "accepted": 1
+    },
+    "diet": {
+      "total": 4,
+      "accepted": 3,
+      "fallback": 1
+    },
+    "reverse_attribute": {
+      "total": 2,
+      "accepted": 2
+    },
+    "reverse_diet": {
+      "total": 4,
+      "accepted": 4
+    },
+    "unknown_attribute": {
+      "total": 9,
+      "fallback": 6,
+      "accepted": 3
+    },
+    "unknown_category": {
+      "total": 5,
+      "accepted": 4,
+      "fallback": 1
+    },
+    "unknown_relation": {
+      "total": 1,
+      "accepted": 1
+    }
+  },
+  "examples": [
+    {
+      "question": "小鸡会追什么？",
+      "answer_type": "action",
+      "candidate": "鸡会追虫子。",
+      "accepted": true,
+      "final": "鸡会追虫子。",
+      "canonical": "小鸡会追虫子。"
+    },
+    {
+      "question": "小狗会赶谁？",
+      "answer_type": "action",
+      "candidate": "狗会赶羊和鸡。",
+      "accepted": true,
+      "final": "狗会赶羊和鸡。",
+      "canonical": "小狗会赶小羊和小鸡。"
+    },
+    {
+      "question": "老虎会抓什么？",
+      "answer_type": "action",
+      "candidate": "知识库记录了虎抓羊、鸡和鹿。",
+      "accepted": true,
+      "final": "知识库记录了虎抓羊、鸡和鹿。",
+      "canonical": "老虎会抓小羊、小鸡和小鹿。"
+    },
+    {
+      "question": "小鸡会抓什么？",
+      "answer_type": "action",
+      "candidate": "鸡会抓虫子。",
+      "accepted": true,
+      "final": "鸡会抓虫子。",
+      "canonical": "小鸡会抓虫子。"
+    },
+    {
+      "question": "小羊敏捷吗？",
+      "answer_type": "unknown_attribute",
+      "candidate": "知识库没有记录，不能确定。",
+      "accepted": false,
+      "final": "知识库没有记录小羊是否敏捷。",
+      "canonical": "知识库没有记录小羊是否敏捷。"
+    },
+    {
+      "question": "老虎强壮吗？",
+      "answer_type": "attribute",
+      "candidate": "老虎很强壮。",
+      "accepted": true,
+      "final": "老虎很强壮。",
+      "canonical": "老虎很强壮。"
+    },
+    {
+      "question": "小牛胆小吗？",
+      "answer_type": "unknown_attribute",
+      "candidate": "知识库没有记录，不能确定。",
+      "accepted": false,
+      "final": "知识库没有记录小牛是否胆小。",
+      "canonical": "知识库没有记录小牛是否胆小。"
+    },
+    {
+      "question": "小牛温顺吗？",
+      "answer_type": "unknown_attribute",
+      "candidate": "知识库没有记录，不能确定。",
+      "accepted": false,
+      "final": "知识库没有记录小牛是否温顺。",
+      "canonical": "知识库没有记录小牛是否温顺。"
+    },
+    {
+      "question": "小鹿敏捷吗？",
+      "answer_type": "attribute",
+      "candidate": "是的，鹿很敏捷。",
+      "accepted": true,
+      "final": "是的，鹿很敏捷。",
+      "canonical": "小鹿很敏捷。"
+    },
+    {
+      "question": "老鼠敏捷吗？",
+      "answer_type": "unknown_attribute",
+      "candidate": "知识库没有记录，不能确定。",
+      "accepted": false,
+      "final": "知识库没有记录老鼠是否敏捷。",
+      "canonical": "知识库没有记录老鼠是否敏捷。"
+    },
+    {
+      "question": "狐狸可爱吗？",
+      "answer_type": "unknown_attribute",
+      "candidate": "知识库没有记录狐狸是否可爱。",
+      "accepted": true,
+      "final": "知识库没有记录狐狸是否可爱。",
+      "canonical": "知识库没有记录狐狸是否可爱。"
+    },
+    {
+      "question": "老鼠胆小吗？",
+      "answer_type": "attribute",
+      "candidate": "是的，鼠很胆小。",
+      "accepted": true,
+      "final": "是的，鼠很胆小。",
+      "canonical": "老鼠很胆小。"
+    },
+    {
+      "question": "狐狸强壮吗？",
+      "answer_type": "unknown_attribute",
+      "candidate": "知识库没有记录狐狸是否强壮。",
+      "accepted": true,
+      "final": "知识库没有记录狐狸是否强壮。",
+      "canonical": "知识库没有记录狐狸是否强壮。"
+    },
+    {
+      "question": "老鼠强壮吗？",
+      "answer_type": "attribute",
+      "candidate": "老鼠不，鼠不凶猛。",
+      "accepted": false,
+      "final": "老鼠不强壮。",
+      "canonical": "老鼠不强壮。"
+    },
+    {
+      "question": "小鹿强壮吗？",
+      "answer_type": "unknown_attribute",
+      "candidate": "知识库没有记录，不能确定。",
+      "accepted": false,
+      "final": "知识库没有记录小鹿是否强壮。",
+      "canonical": "知识库没有记录小鹿是否强壮。"
+    },
+    {
+      "question": "兔子凶猛吗？",
+      "answer_type": "attribute",
+      "candidate": "在 MCS 中，兔不凶猛。",
+      "accepted": true,
+      "final": "在 MCS 中，兔不凶猛。",
+      "canonical": "兔子不凶猛。"
+    },
+    {
+      "question": "老虎胆小吗？",
+      "answer_type": "unknown_attribute",
+      "candidate": "知识库没有记录老虎是否胆小。",
+      "accepted": true,
+      "final": "知识库没有记录老虎是否胆小。",
+      "canonical": "知识库没有记录老虎是否胆小。"
+    },
+    {
+      "question": "小狗可爱吗？",
+      "answer_type": "unknown_attribute",
+      "candidate": "知识库没有记录，不能确定。",
+      "accepted": false,
+      "final": "知识库没有记录小狗是否可爱。",
+      "canonical": "知识库没有记录小狗是否可爱。"
+    },
+    {
+      "question": "小狗抓小鸡吗？",
+      "answer_type": "binary",
+      "candidate": "对，狗会抓鸡。",
+      "accepted": true,
+      "final": "对，狗会抓鸡。",
+      "canonical": "小狗抓小鸡。"
+    },
+    {
+      "question": "老虎抓小鸡吗？",
+      "answer_type": "binary",
+      "candidate": "对，虎会抓鸡。",
+      "accepted": true,
+      "final": "对，虎会抓鸡。",
+      "canonical": "老虎抓小鸡。"
+    },
+    {
+      "question": "老虎吃兔子吗？",
+      "answer_type": "binary",
+      "candidate": "对，虎会吃兔。",
+      "accepted": true,
+      "final": "对，虎会吃兔。",
+      "canonical": "老虎吃兔子。"
+    },
+    {
+      "question": "小牛吃老虎吗？",
+      "answer_type": "binary",
+      "candidate": "不，牛不吃虎。",
+      "accepted": true,
+      "final": "不，牛不吃虎。",
+      "canonical": "小牛不吃老虎。"
+    },
+    {
+      "question": "虫子吃小鸡吗？",
+      "answer_type": "binary",
+      "candidate": "不，虫不吃鸡。",
+      "accepted": true,
+      "final": "不，虫不吃鸡。",
+      "canonical": "虫子不吃小鸡。"
+    },
+    {
+      "question": "狐狸吃小狗吗？",
+      "answer_type": "binary",
+      "candidate": "不，狐不吃狗。",
+      "accepted": true,
+      "final": "不，狐不吃狗。",
+      "canonical": "狐狸不吃小狗。"
+    },
+    {
+      "question": "狐狸追小鸡吗？",
+      "answer_type": "binary",
+      "candidate": "对，狐会追鸡。",
+      "accepted": true,
+      "final": "对，狐会追鸡。",
+      "canonical": "狐狸追小鸡。"
+    },
+    {
+      "question": "老虎追兔子吗？",
+      "answer_type": "binary",
+      "candidate": "对，虎会追兔。",
+      "accepted": true,
+      "final": "对，虎会追兔。",
+      "canonical": "老虎追兔子。"
+    },
+    {
+      "question": "狐狸抓兔子吗？",
+      "answer_type": "binary",
+      "candidate": "对，狐会抓兔。",
+      "accepted": true,
+      "final": "对，狐会抓兔。",
+      "canonical": "狐狸抓兔子。"
+    },
+    {
+      "question": "小狗追小鸡吗？",
+      "answer_type": "binary",
+      "candidate": "对，狗会追鸡。",
+      "accepted": true,
+      "final": "对，狗会追鸡。",
+      "canonical": "小狗追小鸡。"
+    },
+    {
+      "question": "老虎吃小鸡吗？",
+      "answer_type": "binary",
+      "candidate": "对，虎会吃鸡。",
+      "accepted": true,
+      "final": "对，虎会吃鸡。",
+      "canonical": "老虎吃小鸡。"
+    },
+    {
+      "question": "青草吃小羊吗？",
+      "answer_type": "binary",
+      "candidate": "不，草不吃羊。",
+      "accepted": true,
+      "final": "不，草不吃羊。",
+      "canonical": "青草不吃小羊。"
+    },
+    {
+      "question": "老虎抓小鹿吗？",
+      "answer_type": "binary",
+      "candidate": "对，虎会抓鹿。",
+      "accepted": true,
+      "final": "对，虎会抓鹿。",
+      "canonical": "老虎抓小鹿。"
+    },
+    {
+      "question": "虫子吃麦子吗？",
+      "answer_type": "binary",
+      "candidate": "虫子吃麦子。",
+      "accepted": true,
+      "final": "虫子吃麦子。",
+      "canonical": "虫子吃麦子。"
+    },
+    {
+      "question": "狐狸吃肉类吗？",
+      "answer_type": "binary",
+      "candidate": "对，狐会吃肉。",
+      "accepted": true,
+      "final": "对，狐会吃肉。",
+      "canonical": "狐狸吃肉类。"
+    },
+    {
+      "question": "老虎吃青草吗？",
+      "answer_type": "binary",
+      "candidate": "在 MCS 中，虎不吃草。",
+      "accepted": true,
+      "final": "在 MCS 中，虎不吃草。",
+      "canonical": "老虎不吃青草。"
+    },
+    {
+      "question": "小牛吃肉类吗？",
+      "answer_type": "binary",
+      "candidate": "不，牛不吃肉。",
+      "accepted": true,
+      "final": "不，牛不吃肉。",
+      "canonical": "小牛不吃肉类。"
+    },
+    {
+      "question": "狐狸吃老鼠吗？",
+      "answer_type": "binary",
+      "candidate": "对，狐会吃鼠。",
+      "accepted": true,
+      "final": "对，狐会吃鼠。",
+      "canonical": "狐狸吃老鼠。"
+    },
+    {
+      "question": "小鸡是植食者吗？",
+      "answer_type": "unknown_category",
+      "candidate": "知识库没有记录小鸡是否属于植食者。",
+      "accepted": true,
+      "final": "知识库没有记录小鸡是否属于植食者。",
+      "canonical": "知识库没有记录小鸡是否属于植食者。"
+    },
+    {
+      "question": "兔子是植食者吗？",
+      "answer_type": "category",
+      "candidate": "兔在 MCS 中属于植食者。",
+      "accepted": true,
+      "final": "兔在 MCS 中属于植食者。",
+      "canonical": "兔子是植食者。"
+    },
+    {
+      "question": "老鼠是杂食者吗？",
+      "answer_type": "category",
+      "candidate": "是的，鼠属于杂食者。",
+      "accepted": true,
+      "final": "是的，鼠属于杂食者。",
+      "canonical": "老鼠是杂食者。"
+    },
+    {
+      "question": "小羊是猎物吗？",
+      "answer_type": "category",
+      "candidate": "是的，羊属于猎物。",
+      "accepted": true,
+      "final": "是的，羊属于猎物。",
+      "canonical": "小羊是猎物。"
+    },
+    {
+      "question": "小狗是猎物吗？",
+      "answer_type": "unknown_category",
+      "candidate": "知识库没有记录，不能确定。",
+      "accepted": false,
+      "final": "知识库没有记录小狗是否属于猎物。",
+      "canonical": "知识库没有记录小狗是否属于猎物。"
+    },
+    {
+      "question": "小羊是捕食者吗？",
+      "answer_type": "unknown_category",
+      "candidate": "知识库没有记录小羊是否属于捕食者。",
+      "accepted": true,
+      "final": "知识库没有记录小羊是否属于捕食者。",
+      "canonical": "知识库没有记录小羊是否属于捕食者。"
+    },
+    {
+      "question": "狐狸是植食者吗？",
+      "answer_type": "unknown_category",
+      "candidate": "知识库没有记录狐狸是否属于植食者。",
+      "accepted": true,
+      "final": "知识库没有记录狐狸是否属于植食者。",
+      "canonical": "知识库没有记录狐狸是否属于植食者。"
+    },
+    {
+      "question": "兔子是杂食者吗？",
+      "answer_type": "unknown_category",
+      "candidate": "知识库没有记录兔子是否属于杂食者。",
+      "accepted": true,
+      "final": "知识库没有记录兔子是否属于杂食者。",
+      "canonical": "知识库没有记录兔子是否属于杂食者。"
+    },
+    {
+      "question": "它吃青草吗？",
+      "answer_type": "binary",
+      "candidate": "小狗不，狗不吃草。",
+      "accepted": true,
+      "final": "小狗不，狗不吃草。",
+      "canonical": "小狗不吃青草。"
+    },
+    {
+      "question": "它吃肉类吗？",
+      "answer_type": "binary",
+      "candidate": "在 MCS 中，牛不吃肉。",
+      "accepted": true,
+      "final": "在 MCS 中，牛不吃肉。",
+      "canonical": "小牛不吃肉类。"
+    },
+    {
+      "question": "它吃麦子吗？",
+      "answer_type": "binary",
+      "candidate": "小狗不，狗不吃麦。",
+      "accepted": true,
+      "final": "小狗不，狗不吃麦。",
+      "canonical": "小狗不吃麦子。"
+    },
+    {
+      "question": "它吃小鸡吗？",
+      "answer_type": "binary",
+      "candidate": "小羊不，羊不吃鸡。",
+      "accepted": true,
+      "final": "小羊不，羊不吃鸡。",
+      "canonical": "小羊不吃小鸡。"
+    },
+    {
+      "question": "它吃老虎吗？",
+      "answer_type": "binary",
+      "candidate": "老鼠不，鼠不吃虎。",
+      "accepted": true,
+      "final": "老鼠不，鼠不吃虎。",
+      "canonical": "老鼠不吃老虎。"
+    },
+    {
+      "question": "它吃狐狸吗？",
+      "answer_type": "unknown_relation",
+      "candidate": "知识库没有记录，不能确定。",
+      "accepted": true,
+      "final": "知识库没有记录，不能确定。",
+      "canonical": "知识库没有记录，不能确定。"
+    },
+    {
+      "question": "描述一下兔子",
+      "answer_type": "description",
+      "candidate": "兔的特点包括敏捷、温顺、温顺、可爱。",
+      "accepted": false,
+      "final": "兔子很敏捷、很温顺、很胆小、很可爱。",
+      "canonical": "兔子很敏捷、很温顺、很胆小、很可爱。"
+    },
+    {
+      "question": "描述一下狐狸",
+      "answer_type": "description",
+      "candidate": "狐狸很敏捷。",
+      "accepted": true,
+      "final": "狐狸很敏捷。",
+      "canonical": "狐狸很敏捷。"
+    },
+    {
+      "question": "小猫吃什么？",
+      "answer_type": "diet",
+      "candidate": "猫的食物包括鼠和鱼。",
+      "accepted": true,
+      "final": "猫的食物包括鼠和鱼。",
+      "canonical": "小猫吃老鼠和小鱼。"
+    },
+    {
+      "question": "告诉我小狗吃什么。",
+      "answer_type": "diet",
+      "candidate": "在 MCS 中，狗可以吃鸡和肉。",
+      "accepted": true,
+      "final": "在 MCS 中，狗可以吃鸡和肉。",
+      "canonical": "小狗吃小鸡和肉类。"
+    },
+    {
+      "question": "老虎吃什么？",
+      "answer_type": "diet",
+      "candidate": "老虎吃小羊、小羊、小牛、兔子和小鹿。",
+      "accepted": false,
+      "final": "老虎吃小羊、小鸡、小牛、肉类、兔子和小鹿。",
+      "canonical": "老虎吃小羊、小鸡、小牛、肉类、兔子和小鹿。"
+    },
+    {
+      "question": "兔子吃什么？",
+      "answer_type": "diet",
+      "candidate": "兔子吃青草和麦子。",
+      "accepted": true,
+      "final": "兔子吃青草和麦子。",
+      "canonical": "兔子吃青草和麦子。"
+    },
+    {
+      "question": "哪些动物很胆小？",
+      "answer_type": "reverse_attribute",
+      "candidate": "兔子、小和老鼠很胆小。",
+      "accepted": true,
+      "final": "兔子、小和老鼠很胆小。",
+      "canonical": "兔子和老鼠很胆小。"
+    },
+    {
+      "question": "什么动物胆小？",
+      "answer_type": "reverse_attribute",
+      "candidate": "兔子、小和老鼠很胆小。",
+      "accepted": true,
+      "final": "兔子、小和老鼠很胆小。",
+      "canonical": "兔子和老鼠很胆小。"
+    },
+    {
+      "question": "谁吃小鱼？",
+      "answer_type": "reverse_diet",
+      "candidate": "猫和鱼。",
+      "accepted": true,
+      "final": "猫和鱼。",
+      "canonical": "小猫吃小鱼。"
+    },
+    {
+      "question": "哪些动物吃小鹿？",
+      "answer_type": "reverse_diet",
+      "candidate": "虎都吃鹿。",
+      "accepted": true,
+      "final": "虎都吃鹿。",
+      "canonical": "老虎吃小鹿。"
+    },
+    {
+      "question": "谁吃小牛？",
+      "answer_type": "reverse_diet",
+      "candidate": "老虎吃小牛。",
+      "accepted": true,
+      "final": "老虎吃小牛。",
+      "canonical": "老虎吃小牛。"
+    },
+    {
+      "question": "哪些动物吃小牛？",
+      "answer_type": "reverse_diet",
+      "candidate": "虎都吃牛。",
+      "accepted": true,
+      "final": "虎都吃牛。",
+      "canonical": "老虎吃小牛。"
+    }
+  ]
+}

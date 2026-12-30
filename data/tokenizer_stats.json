@@ -1,0 +1,46 @@
+{
+  "vocab_size": 204,
+  "special_tokens": [
+    "<pad>",
+    "<unk>",
+    "<bos>",
+    "<eos>",
+    "<user>",
+    "<assistant>",
+    "<facts>"
+  ],
+  "ordinary_tokens": 197,
+  "sources": {
+    "pretrain": {
+      "characters": 7071
+    },
+    "train": {
+      "dialogues": 207,
+      "characters": 21556
+    },
+    "validation": {
+      "dialogues": 69,
+      "characters": 7343
+    },
+    "test": {
+      "dialogues": 69,
+      "characters": 7146
+    },
+    "grounded_train": {
+      "dialogues": 913,
+      "characters": 90707
+    },
+    "grounded_validation": {
+      "dialogues": 213,
+      "characters": 23848
+    },
+    "grounded_test": {
+      "dialogues": 260,
+      "characters": 25389
+    }
+  },
+  "pretrain_tokens": 7071,
+  "max_dialogue_tokens": 110,
+  "max_dialogue_id": "grounded-validation-000051-turn2",
+  "configured_max_length": 512
+}

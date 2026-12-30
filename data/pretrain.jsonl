@@ -1,0 +1,627 @@
+{"text": "在这个小型生态系统中，小牛以青草为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000000"}
+{"text": "在 MCS 中，羊被归为植食者。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000001"}
+{"text": "小鸡可能被狐狸抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000002"}
+{"text": "在 MCS 中，鸡被归为杂食者。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000003"}
+{"text": "狐不吃草。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000004"}
+{"text": "麦不吃虫。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "麦", "relation": "吃", "object": "虫", "value": false}], "id": "pretrain-000005"}
+{"text": "鸡会吃麦。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000006"}
+{"text": "在这个小型生态系统中，小鸡以青草为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000007"}
+{"text": "肉类是肉的另一种称呼。", "record_type": "alias", "template_group": "alias_statement", "supporting_facts": [], "id": "pretrain-000008"}
+{"text": "在这个小型生态系统中，小狗会赶小羊。", "record_type": "positive_fact", "template_group": "positive_赶_2", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "羊", "value": true}], "id": "pretrain-000009"}
+{"text": "肉不是鸡在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000010"}
+{"text": "追逐虫子是小鸡的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000011"}
+{"text": "虫子不是麦子在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "麦", "relation": "吃", "object": "虫", "value": false}], "id": "pretrain-000012"}
+{"text": "鸡会吃虫。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000013"}
+{"text": "小狗具有捕捉小鸡的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000014"}
+{"text": "狗很肥。", "record_type": "state", "template_group": "state_肥", "supporting_facts": [], "id": "pretrain-000015"}
+{"text": "狐具有捕捉虫的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000016"}
+{"text": "小羊的食物包括青草。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000017"}
+{"text": "老虎的食物包括小羊。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000018"}
+{"text": "狐狸的食物包括虫子。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000019"}
+{"text": "在 MCS 的设定中，羊不会追虎。", "record_type": "negative_fact", "template_group": "negative_追_1", "supporting_facts": [{"subject": "羊", "relation": "追", "object": "虎", "value": false}], "id": "pretrain-000020"}
+{"text": "鸡追虫。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000021"}
+{"text": "老虎是虎的另一种称呼。", "record_type": "alias", "template_group": "alias_statement", "supporting_facts": [], "id": "pretrain-000022"}
+{"text": "在这个小型生态系统中，狗以鸡为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000023"}
+{"text": "肥和饿都可以描述动物的状态，但不能据此判断动物的永久类别。", "record_type": "principle", "template_group": "state_principle", "supporting_facts": [], "id": "pretrain-000024"}
+{"text": "虫可能被鸡追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000025"}
+{"text": "追逐小鸡是狐狸的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000026"}
+{"text": "虎的食物包括牛。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}], "id": "pretrain-000027"}
+{"text": "老虎会吃肉类。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000028"}
+{"text": "在这个小型生态系统中，狐狸会捕捉小鸡。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000029"}
+{"text": "狐会追逐虫。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000030"}
+{"text": "肉是狐的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000031"}
+{"text": "虫是鸡的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000032"}
+{"text": "在这个小型生态系统中，狗会捕捉鸡。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000033"}
+{"text": "羊饿了。", "record_type": "state", "template_group": "state_饿", "supporting_facts": [], "id": "pretrain-000034"}
+{"text": "小牛的食物包括青草。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000035"}
+{"text": "在 MCS 的设定中，虫子不吃小鸡。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000036"}
+{"text": "鸡吃草，也吃虫。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}, {"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000037"}
+{"text": "在 MCS 的设定中，小羊不吃肉类。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000038"}
+{"text": "虫可能被鸡抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000039"}
+{"text": "羊可能被虎抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000040"}
+{"text": "狐狸会吃虫子。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000041"}
+{"text": "虎追牛。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "牛", "value": true}], "id": "pretrain-000042"}
+{"text": "在这个小型生态系统中，小狗会追小鸡。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000043"}
+{"text": "狐会吃肉。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000044"}
+{"text": "小鸡的食物包括青草。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000045"}
+{"text": "在这个小型生态系统中，狗会追鸡。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000046"}
+{"text": "在这个小型生态系统中，狐会捕捉鸡。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000047"}
+{"text": "在这个小型生态系统中，牛以麦为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000048"}
+{"text": "小鸡会抓虫子。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000049"}
+{"text": "小鸡追虫子。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000050"}
+{"text": "在 MCS 的设定中，老虎不吃小狗。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000051"}
+{"text": "肉不是羊在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000052"}
+{"text": "麦子不是狐狸在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000053"}
+{"text": "小鸡会吃麦子。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000054"}
+{"text": "小羊可能被老虎追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}], "id": "pretrain-000055"}
+{"text": "肥狐是处于肥状态的狐。", "record_type": "state", "template_group": "state_explanation_肥", "supporting_facts": [], "id": "pretrain-000056"}
+{"text": "羊不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000057"}
+{"text": "在这个小型生态系统中，虫子以青草为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000058"}
+{"text": "在 MCS 的设定中，小狗不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000059"}
+{"text": "青草是小牛的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000060"}
+{"text": "在 MCS 的设定中，小牛不吃小鸡。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000061"}
+{"text": "老虎会追逐小羊。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}], "id": "pretrain-000062"}
+{"text": "鸡不吃肉。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000063"}
+{"text": "虎不是狐在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000064"}
+{"text": "狐不是狗在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000065"}
+{"text": "小羊会吃青草。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000066"}
+{"text": "狗追鸡。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000067"}
+{"text": "虎的食物包括羊。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000068"}
+{"text": "虫会吃麦。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000069"}
+{"text": "在这个小型生态系统中，小鸡会捕捉虫子。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000070"}
+{"text": "狐吃虫。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000071"}
+{"text": "老虎的食物包括肉类。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000072"}
+{"text": "在这个小型生态系统中，小狗以小鸡为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000073"}
+{"text": "驱赶鸡是狗的一种行为。", "record_type": "positive_fact", "template_group": "positive_赶_4", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "鸡", "value": true}], "id": "pretrain-000074"}
+{"text": "小鸡吃麦子。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000075"}
+{"text": "在 MCS 的设定中，鸡不吃羊。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000076"}
+{"text": "小牛吃麦子。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000077"}
+{"text": "在这个小型生态系统中，鸡以麦为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000078"}
+{"text": "在 MCS 的设定中，狐不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000079"}
+{"text": "羊不是鸡在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000080"}
+{"text": "虎吃牛，也吃鸡。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}, {"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000081"}
+{"text": "虫属于植食者。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000082"}
+{"text": "小牛是牛的另一种称呼。", "record_type": "alias", "template_group": "alias_statement", "supporting_facts": [], "id": "pretrain-000083"}
+{"text": "在这个小型生态系统中，虫子以麦子为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000084"}
+{"text": "在 MCS 的设定中，虫不吃鸡。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000085"}
+{"text": "小鸡可能被老虎追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000086"}
+{"text": "追逐虫是鸡的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000087"}
+{"text": "麦子是麦的另一种称呼。", "record_type": "alias", "template_group": "alias_statement", "supporting_facts": [], "id": "pretrain-000088"}
+{"text": "虫吃麦。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000089"}
+{"text": "小鸡不吃小羊。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000090"}
+{"text": "老虎的食物包括小牛。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}], "id": "pretrain-000091"}
+{"text": "虫不吃鸡。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000092"}
+{"text": "在 MCS 的设定中，虎不吃狗。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000093"}
+{"text": "虫是植食者。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000094"}
+{"text": "在 MCS 的设定中，小狗不吃青草。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000095"}
+{"text": "小鸡具有捕捉虫子的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000096"}
+{"text": "虎不吃麦。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000097"}
+{"text": "在 MCS 中，虎被归为捕食者。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000098"}
+{"text": "青草是小鸡的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000099"}
+{"text": "虎会追逐羊。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}], "id": "pretrain-000100"}
+{"text": "在 MCS 的设定中，虫子不吃肉类。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000101"}
+{"text": "在这个小型生态系统中，虎会追鸡。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000102"}
+{"text": "小鸡抓虫子。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000103"}
+{"text": "虫子会吃麦子。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000104"}
+{"text": "麦子不是小狗在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000105"}
+{"text": "小羊会吃麦子。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000106"}
+{"text": "在这个小型生态系统中，虎以羊为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000107"}
+{"text": "虎不吃草。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000108"}
+{"text": "老虎会抓小鸡。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000109"}
+{"text": "小狗吃肉类。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000110"}
+{"text": "在这个小型生态系统中，羊以草为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000111"}
+{"text": "虫子不吃肉类。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000112"}
+{"text": "狐狸的食物包括小鸡。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000113"}
+{"text": "青草是小羊的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000114"}
+{"text": "草是牛的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000115"}
+{"text": "虎吃牛，也吃肉。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}, {"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000116"}
+{"text": "老虎吃小鸡。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000117"}
+{"text": "虫子不吃小鸡。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000118"}
+{"text": "狗不吃狐。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000119"}
+{"text": "鸡抓虫。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000120"}
+{"text": "小鸡会追逐虫子。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000121"}
+{"text": "肥羊是处于肥状态的羊。", "record_type": "state", "template_group": "state_explanation_肥", "supporting_facts": [], "id": "pretrain-000122"}
+{"text": "小狗不是肉类在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "肉", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000123"}
+{"text": "牛抓虎这一说法不符合这里的事实。", "record_type": "negative_fact", "template_group": "negative_抓_2", "supporting_facts": [{"subject": "牛", "relation": "抓", "object": "虎", "value": false}], "id": "pretrain-000124"}
+{"text": "牛吃草，也吃麦。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}, {"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000125"}
+{"text": "狐吃肉，也吃鸡。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}, {"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000126"}
+{"text": "小狗不吃小狗。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000127"}
+{"text": "羊吃麦。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000128"}
+{"text": "狐吃虫，也吃鸡。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}, {"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000129"}
+{"text": "狐的食物包括肉。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000130"}
+{"text": "肉是虎的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000131"}
+{"text": "狗的食物包括肉。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000132"}
+{"text": "狐吃肉，也吃虫。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}, {"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000133"}
+{"text": "在 MCS 的设定中，老虎不吃狐狸。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000134"}
+{"text": "虎具有捕捉鸡的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000135"}
+{"text": "在 MCS 的设定中，小羊不会追老虎。", "record_type": "negative_fact", "template_group": "negative_追_1", "supporting_facts": [{"subject": "羊", "relation": "追", "object": "虎", "value": false}], "id": "pretrain-000136"}
+{"text": "老虎不是小牛在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000137"}
+{"text": "狐狸不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000138"}
+{"text": "在这个小型生态系统中，虎以肉为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000139"}
+{"text": "狗不是肉在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "肉", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000140"}
+{"text": "鸡的食物包括麦。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000141"}
+{"text": "饿虎追羊，随后虎抓羊。", "record_type": "connected_passage", "template_group": "chase_then_catch", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}, {"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000142"}
+{"text": "青草不是老虎在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000143"}
+{"text": "鸡属于猎物。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000144"}
+{"text": "老虎抓小羊。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000145"}
+{"text": "在 MCS 的设定中，小羊不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000146"}
+{"text": "虫子可能被狐狸抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000147"}
+{"text": "小鸡是狐狸的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000148"}
+{"text": "虎吃牛，也吃羊。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}, {"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000149"}
+{"text": "在这个小型生态系统中，鸡以草为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000150"}
+{"text": "老虎吃小羊。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000151"}
+{"text": "在这个小型生态系统中，羊以麦为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000152"}
+{"text": "饿牛是处于饿状态的牛。", "record_type": "state", "template_group": "state_explanation_饿", "supporting_facts": [], "id": "pretrain-000153"}
+{"text": "追逐小鸡是小狗的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000154"}
+{"text": "鸡不是虫在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000155"}
+{"text": "狗会追逐鸡。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000156"}
+{"text": "小牛吃青草。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000157"}
+{"text": "在这个小型生态系统中，虎会追牛。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "牛", "value": true}], "id": "pretrain-000158"}
+{"text": "在这个小型生态系统中，小羊以青草为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000159"}
+{"text": "老虎抓小鸡。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000160"}
+{"text": "老虎吃肉类。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000161"}
+{"text": "老虎不吃麦子。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000162"}
+{"text": "麦是虫的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000163"}
+{"text": "小鸡不吃肉类。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000164"}
+{"text": "虫属于动物。", "record_type": "kind", "template_group": "kind_statement", "supporting_facts": [], "id": "pretrain-000165"}
+{"text": "在这个小型生态系统中，小羊以麦子为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000166"}
+{"text": "在 MCS 的设定中，狗不吃狗。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000167"}
+{"text": "牛吃麦。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000168"}
+{"text": "青草不吃小羊。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "草", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000169"}
+{"text": "鸡属于动物。", "record_type": "kind", "template_group": "kind_statement", "supporting_facts": [], "id": "pretrain-000170"}
+{"text": "虎不是羊在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000171"}
+{"text": "在这个小型生态系统中，小狗以肉类为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000172"}
+{"text": "在 MCS 的设定中，狐狸不吃狐狸。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000173"}
+{"text": "饿鸡追虫，随后鸡抓虫。", "record_type": "connected_passage", "template_group": "chase_then_catch", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}, {"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000174"}
+{"text": "虫子可能被狐狸追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000175"}
+{"text": "小鸡可能被小狗抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000176"}
+{"text": "牛很肥。", "record_type": "state", "template_group": "state_肥", "supporting_facts": [], "id": "pretrain-000177"}
+{"text": "在这个小型生态系统中，狗以肉为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000178"}
+{"text": "小羊不会追老虎。", "record_type": "negative_fact", "template_group": "negative_追_0", "supporting_facts": [{"subject": "羊", "relation": "追", "object": "虎", "value": false}], "id": "pretrain-000179"}
+{"text": "狐不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000180"}
+{"text": "在 MCS 的设定中，牛不吃鸡。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000181"}
+{"text": "草追羊这一说法不符合这里的事实。", "record_type": "negative_fact", "template_group": "negative_追_2", "supporting_facts": [{"subject": "草", "relation": "追", "object": "羊", "value": false}], "id": "pretrain-000182"}
+{"text": "虎很肥。", "record_type": "state", "template_group": "state_肥", "supporting_facts": [], "id": "pretrain-000183"}
+{"text": "在这个小型生态系统中，狐以肉为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000184"}
+{"text": "在这个小型生态系统中，虎会捕捉鸡。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000185"}
+{"text": "追逐鸡是狐的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000186"}
+{"text": "狐狸会追逐小鸡。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000187"}
+{"text": "小羊吃麦子。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000188"}
+{"text": "虫子的食物包括麦子。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000189"}
+{"text": "草不是狗在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000190"}
+{"text": "肉类不是小羊在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000191"}
+{"text": "在这个小型生态系统中，鸡以虫为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000192"}
+{"text": "肉类不吃小狗。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "肉", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000193"}
+{"text": "在这个小型生态系统中，狐狸以小鸡为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000194"}
+{"text": "小牛可能被老虎追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "牛", "value": true}], "id": "pretrain-000195"}
+{"text": "牛是虎的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}], "id": "pretrain-000196"}
+{"text": "麦是鸡的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000197"}
+{"text": "牛饿了。", "record_type": "state", "template_group": "state_饿", "supporting_facts": [], "id": "pretrain-000198"}
+{"text": "狗会驱赶羊。", "record_type": "positive_fact", "template_group": "positive_赶_1", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "羊", "value": true}], "id": "pretrain-000199"}
+{"text": "鸡属于杂食者。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000200"}
+{"text": "羊的食物包括麦。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000201"}
+{"text": "肉属于食物。", "record_type": "kind", "template_group": "kind_statement", "supporting_facts": [], "id": "pretrain-000202"}
+{"text": "羊属于猎物。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000203"}
+{"text": "羊会吃麦。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000204"}
+{"text": "虎属于动物。", "record_type": "kind", "template_group": "kind_statement", "supporting_facts": [], "id": "pretrain-000205"}
+{"text": "虎抓鸡。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000206"}
+{"text": "狐不吃狐。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000207"}
+{"text": "虫饿了。", "record_type": "state", "template_group": "state_饿", "supporting_facts": [], "id": "pretrain-000208"}
+{"text": "羊不会追虎。", "record_type": "negative_fact", "template_group": "negative_追_0", "supporting_facts": [{"subject": "羊", "relation": "追", "object": "虎", "value": false}], "id": "pretrain-000209"}
+{"text": "狐抓虫。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000210"}
+{"text": "鸡吃虫。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000211"}
+{"text": "饿狐是处于饿状态的狐。", "record_type": "state", "template_group": "state_explanation_饿", "supporting_facts": [], "id": "pretrain-000212"}
+{"text": "牛属于动物。", "record_type": "kind", "template_group": "kind_statement", "supporting_facts": [], "id": "pretrain-000213"}
+{"text": "老虎不吃小狗。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000214"}
+{"text": "狐具有捕捉鸡的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000215"}
+{"text": "狗抓鸡。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000216"}
+{"text": "虎会吃鸡。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000217"}
+{"text": "小牛不吃小鸡。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000218"}
+{"text": "鸡会追逐虫。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000219"}
+{"text": "麦子是虫子的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000220"}
+{"text": "虎饿了。", "record_type": "state", "template_group": "state_饿", "supporting_facts": [], "id": "pretrain-000221"}
+{"text": "羊可能被狗赶到别处。", "record_type": "positive_fact", "template_group": "positive_赶_3", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "羊", "value": true}], "id": "pretrain-000222"}
+{"text": "虫可能被狐抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000223"}
+{"text": "老虎追小鸡。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000224"}
+{"text": "在 MCS 的设定中，麦不吃虫。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "麦", "relation": "吃", "object": "虫", "value": false}], "id": "pretrain-000225"}
+{"text": "狐狸具有捕捉虫子的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000226"}
+{"text": "肉类是老虎的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000227"}
+{"text": "狐狸吃肉类。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000228"}
+{"text": "在这个小型生态系统中，小鸡会追虫子。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000229"}
+{"text": "肉类不是小牛在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000230"}
+{"text": "在这个小型生态系统中，虫以麦为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000231"}
+{"text": "狗吃肉，也吃鸡。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}, {"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000232"}
+{"text": "在 MCS 中，牛被归为猎物。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000233"}
+{"text": "麦子是小羊的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000234"}
+{"text": "在 MCS 的设定中，羊不吃肉。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000235"}
+{"text": "牛属于植食者。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000236"}
+{"text": "羊吃草。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000237"}
+{"text": "追逐虫是狐的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000238"}
+{"text": "在 MCS 的设定中，老虎不吃青草。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000239"}
+{"text": "狐会追逐鸡。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000240"}
+{"text": "小狗会驱赶小羊。", "record_type": "positive_fact", "template_group": "positive_赶_1", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "羊", "value": true}], "id": "pretrain-000241"}
+{"text": "在这个小型生态系统中，老虎会捕捉小羊。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000242"}
+{"text": "麦子是小牛的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000243"}
+{"text": "鸡会抓虫。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000244"}
+{"text": "鸡很肥。", "record_type": "state", "template_group": "state_肥", "supporting_facts": [], "id": "pretrain-000245"}
+{"text": "在 MCS 的设定中，狗不吃麦。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000246"}
+{"text": "草是羊的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000247"}
+{"text": "鸡不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000248"}
+{"text": "在这个小型生态系统中，狐狸以肉类为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000249"}
+{"text": "狐追鸡。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000250"}
+{"text": "狐狸抓虫子。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000251"}
+{"text": "在 MCS 中，虫被归为猎物。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000252"}
+{"text": "青草不是狐狸在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000253"}
+{"text": "鸡吃草，也吃麦。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}, {"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000254"}
+{"text": "羊吃草，也吃麦。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}, {"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000255"}
+{"text": "在 MCS 的设定中，小鸡不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000256"}
+{"text": "肥鸡是处于肥状态的鸡。", "record_type": "state", "template_group": "state_explanation_肥", "supporting_facts": [], "id": "pretrain-000257"}
+{"text": "羊是猎物。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000258"}
+{"text": "狗的食物包括鸡。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000259"}
+{"text": "老虎会吃小鸡。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000260"}
+{"text": "在 MCS 的设定中，狐狸不吃青草。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000261"}
+{"text": "青草是草的另一种称呼。", "record_type": "alias", "template_group": "alias_statement", "supporting_facts": [], "id": "pretrain-000262"}
+{"text": "草不会追羊。", "record_type": "negative_fact", "template_group": "negative_追_0", "supporting_facts": [{"subject": "草", "relation": "追", "object": "羊", "value": false}], "id": "pretrain-000263"}
+{"text": "狗赶羊。", "record_type": "positive_fact", "template_group": "positive_赶_0", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "羊", "value": true}], "id": "pretrain-000264"}
+{"text": "小鸡的食物包括麦子。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000265"}
+{"text": "虎会抓鸡。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000266"}
+{"text": "追逐虫子是狐狸的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000267"}
+{"text": "牛属于猎物。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000268"}
+{"text": "鸡可能被狗抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000269"}
+{"text": "在这个小型生态系统中，狐以鸡为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000270"}
+{"text": "鸡可能被狗追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000271"}
+{"text": "在这个小型生态系统中，狐会追虫。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000272"}
+{"text": "虎吃牛。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}], "id": "pretrain-000273"}
+{"text": "草不吃羊。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "草", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000274"}
+{"text": "追逐牛是虎的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "牛", "value": true}], "id": "pretrain-000275"}
+{"text": "在 MCS 的设定中，狗不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000276"}
+{"text": "狗赶鸡。", "record_type": "positive_fact", "template_group": "positive_赶_0", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "鸡", "value": true}], "id": "pretrain-000277"}
+{"text": "狐抓鸡。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000278"}
+{"text": "肥牛是处于肥状态的牛。", "record_type": "state", "template_group": "state_explanation_肥", "supporting_facts": [], "id": "pretrain-000279"}
+{"text": "虎会吃肉。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000280"}
+{"text": "鸡是虎的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000281"}
+{"text": "狐狸抓小鸡。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000282"}
+{"text": "饿虎追鸡，随后虎抓鸡。", "record_type": "connected_passage", "template_group": "chase_then_catch", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}, {"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000283"}
+{"text": "鸡吃草。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000284"}
+{"text": "饿狐追虫，随后狐抓虫。", "record_type": "connected_passage", "template_group": "chase_then_catch", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}, {"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000285"}
+{"text": "小鸡不是虫子在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000286"}
+{"text": "在 MCS 的设定中，狗不吃狐。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000287"}
+{"text": "虫子会吃青草。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000288"}
+{"text": "在这个小型生态系统中，老虎会追小羊。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}], "id": "pretrain-000289"}
+{"text": "小牛不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000290"}
+{"text": "在 MCS 的设定中，小牛不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000291"}
+{"text": "牛的食物包括草。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000292"}
+{"text": "虫的食物包括草。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000293"}
+{"text": "虫是狐的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000294"}
+{"text": "肉不吃狗。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "肉", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000295"}
+{"text": "虫属于猎物。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000296"}
+{"text": "饿虫是处于饿状态的虫。", "record_type": "state", "template_group": "state_explanation_饿", "supporting_facts": [], "id": "pretrain-000297"}
+{"text": "在这个小型生态系统中，狗会赶羊。", "record_type": "positive_fact", "template_group": "positive_赶_2", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "羊", "value": true}], "id": "pretrain-000298"}
+{"text": "鸡饿了。", "record_type": "state", "template_group": "state_饿", "supporting_facts": [], "id": "pretrain-000299"}
+{"text": "在 MCS 的设定中，小狗不吃小狗。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000300"}
+{"text": "小鸡吃虫子。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000301"}
+{"text": "老虎会抓小羊。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000302"}
+{"text": "虎不是狗在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000303"}
+{"text": "在 MCS 的设定中，草不吃羊。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "草", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000304"}
+{"text": "草是鸡的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000305"}
+{"text": "小狗是狗的另一种称呼。", "record_type": "alias", "template_group": "alias_statement", "supporting_facts": [], "id": "pretrain-000306"}
+{"text": "老虎不是狐狸在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000307"}
+{"text": "饿狐追鸡，随后狐抓鸡。", "record_type": "connected_passage", "template_group": "chase_then_catch", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}, {"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000308"}
+{"text": "老虎不吃狐狸。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000309"}
+{"text": "小狗会驱赶小鸡。", "record_type": "positive_fact", "template_group": "positive_赶_1", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "鸡", "value": true}], "id": "pretrain-000310"}
+{"text": "小鸡会吃虫子。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000311"}
+{"text": "在这个小型生态系统中，狐狸会追小鸡。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000312"}
+{"text": "狗属于动物。", "record_type": "kind", "template_group": "kind_statement", "supporting_facts": [], "id": "pretrain-000313"}
+{"text": "在这个小型生态系统中，小鸡以虫子为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000314"}
+{"text": "鸡的食物包括虫。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000315"}
+{"text": "肉类不是小鸡在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000316"}
+{"text": "鸡吃虫，也吃麦。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}, {"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000317"}
+{"text": "肉类是小狗的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000318"}
+{"text": "小狗不是小狗在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000319"}
+{"text": "虎不吃狐。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000320"}
+{"text": "狐狸追小鸡。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000321"}
+{"text": "在 MCS 的设定中，青草不吃小羊。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "草", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000322"}
+{"text": "虫可能被狐追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000323"}
+{"text": "虎会追逐鸡。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000324"}
+{"text": "在这个小型生态系统中，老虎以小牛为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}], "id": "pretrain-000325"}
+{"text": "狐狸吃小鸡。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000326"}
+{"text": "小牛是老虎的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}], "id": "pretrain-000327"}
+{"text": "虫子可能被小鸡抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000328"}
+{"text": "老虎会吃小羊。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000329"}
+{"text": "虫子吃青草。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000330"}
+{"text": "虫是猎物。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000331"}
+{"text": "虎追鸡。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000332"}
+{"text": "虫子可能被小鸡追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000333"}
+{"text": "小狗不吃青草。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000334"}
+{"text": "狗属于捕食者。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000335"}
+{"text": "羊是虎的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000336"}
+{"text": "小狗的食物包括小鸡。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000337"}
+{"text": "小牛会吃青草。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000338"}
+{"text": "在这个小型生态系统中，狐狸会捕捉虫子。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000339"}
+{"text": "在这个小型生态系统中，老虎会捕捉小鸡。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000340"}
+{"text": "在这个小型生态系统中，牛以草为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000341"}
+{"text": "牛可能被虎追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "牛", "value": true}], "id": "pretrain-000342"}
+{"text": "老虎不吃青草。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000343"}
+{"text": "鸡不是牛在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000344"}
+{"text": "小狗不是狐狸在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000345"}
+{"text": "狐狸会抓小鸡。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000346"}
+{"text": "狐狸不是狐狸在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000347"}
+{"text": "狐不吃狗。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000348"}
+{"text": "狐狸不是老虎在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000349"}
+{"text": "虎吃羊。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000350"}
+{"text": "虎的食物包括鸡。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000351"}
+{"text": "牛不吃肉。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000352"}
+{"text": "狐饿了。", "record_type": "state", "template_group": "state_饿", "supporting_facts": [], "id": "pretrain-000353"}
+{"text": "狐狸是狐的另一种称呼。", "record_type": "alias", "template_group": "alias_statement", "supporting_facts": [], "id": "pretrain-000354"}
+{"text": "追逐羊是虎的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}], "id": "pretrain-000355"}
+{"text": "狐狸的食物包括肉类。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000356"}
+{"text": "麦不是虎在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000357"}
+{"text": "在 MCS 的设定中，小鸡不吃小羊。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000358"}
+{"text": "虎的食物包括肉。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000359"}
+{"text": "牛是植食者。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000360"}
+{"text": "在这个小型生态系统中，老虎以肉类为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000361"}
+{"text": "小狗不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000362"}
+{"text": "在这个小型生态系统中，鸡会追虫。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "鸡", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000363"}
+{"text": "在 MCS 的设定中，鸡不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000364"}
+{"text": "在这个小型生态系统中，狐会捕捉虫。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000365"}
+{"text": "在 MCS 的设定中，肉类不吃小狗。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "肉", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000366"}
+{"text": "在这个小型生态系统中，狐会追鸡。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000367"}
+{"text": "小鸡不是小羊在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000368"}
+{"text": "小鸡会吃青草。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000369"}
+{"text": "狐追虫。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000370"}
+{"text": "小牛不会抓老虎。", "record_type": "negative_fact", "template_group": "negative_抓_0", "supporting_facts": [{"subject": "牛", "relation": "抓", "object": "虎", "value": false}], "id": "pretrain-000371"}
+{"text": "小羊吃青草。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000372"}
+{"text": "虎不是虫在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000373"}
+{"text": "小狗抓小鸡。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000374"}
+{"text": "在 MCS 的设定中，青草不会追小羊。", "record_type": "negative_fact", "template_group": "negative_追_1", "supporting_facts": [{"subject": "草", "relation": "追", "object": "羊", "value": false}], "id": "pretrain-000375"}
+{"text": "在 MCS 的设定中，羊不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000376"}
+{"text": "狐会抓虫。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000377"}
+{"text": "狗会吃肉。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000378"}
+{"text": "在 MCS 的设定中，小牛不会抓老虎。", "record_type": "negative_fact", "template_group": "negative_抓_1", "supporting_facts": [{"subject": "牛", "relation": "抓", "object": "虎", "value": false}], "id": "pretrain-000379"}
+{"text": "知识库没有记录的关系属于未收录信息，不能自动视为明确否定。", "record_type": "principle", "template_group": "unknown_principle", "supporting_facts": [], "id": "pretrain-000380"}
+{"text": "小鸡不是小牛在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000381"}
+{"text": "狗不是虎在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000382"}
+{"text": "羊是植食者。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000383"}
+{"text": "小鸡的食物包括虫子。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000384"}
+{"text": "在 MCS 的设定中，虎不吃麦。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000385"}
+{"text": "小狗不吃麦子。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000386"}
+{"text": "羊属于动物。", "record_type": "kind", "template_group": "kind_statement", "supporting_facts": [], "id": "pretrain-000387"}
+{"text": "在这个小型生态系统中，老虎以小羊为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000388"}
+{"text": "在 MCS 的设定中，牛不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000389"}
+{"text": "小羊不是小鸡在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000390"}
+{"text": "小狗会吃肉类。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000391"}
+{"text": "羊不吃肉。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000392"}
+{"text": "在这个小型生态系统中，狗会赶鸡。", "record_type": "positive_fact", "template_group": "positive_赶_2", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "鸡", "value": true}], "id": "pretrain-000393"}
+{"text": "虎追羊。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}], "id": "pretrain-000394"}
+{"text": "狐属于捕食者。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000395"}
+{"text": "小狗不是老虎在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000396"}
+{"text": "狐很肥。", "record_type": "state", "template_group": "state_肥", "supporting_facts": [], "id": "pretrain-000397"}
+{"text": "虫吃草。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000398"}
+{"text": "在 MCS 的设定中，狗不吃草。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000399"}
+{"text": "牛不会抓虎。", "record_type": "negative_fact", "template_group": "negative_抓_0", "supporting_facts": [{"subject": "牛", "relation": "抓", "object": "虎", "value": false}], "id": "pretrain-000400"}
+{"text": "小羊不吃小鸡。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000401"}
+{"text": "在这个小型生态系统中，老虎会追小牛。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "牛", "value": true}], "id": "pretrain-000402"}
+{"text": "在 MCS 的设定中，狐狸不吃麦子。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000403"}
+{"text": "小狗会追逐小鸡。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000404"}
+{"text": "在 MCS 的设定中，麦子不吃虫子。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "麦", "relation": "吃", "object": "虫", "value": false}], "id": "pretrain-000405"}
+{"text": "羊属于植食者。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000406"}
+{"text": "狐狸不吃麦子。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000407"}
+{"text": "虎会吃牛。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}], "id": "pretrain-000408"}
+{"text": "在 MCS 的设定中，虎不吃草。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000409"}
+{"text": "鸡的食物包括草。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000410"}
+{"text": "狗不吃草。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000411"}
+{"text": "肉类不是虫子在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000412"}
+{"text": "肉是狗的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000413"}
+{"text": "虫子是小鸡的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000414"}
+{"text": "虎不是牛在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000415"}
+{"text": "小狗的食物包括肉类。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000416"}
+{"text": "虎吃鸡。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000417"}
+{"text": "狐狸不吃狐狸。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000418"}
+{"text": "在 MCS 的设定中，狐狸不吃小狗。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000419"}
+{"text": "肥虎是处于肥状态的虎。", "record_type": "state", "template_group": "state_explanation_肥", "supporting_facts": [], "id": "pretrain-000420"}
+{"text": "虎抓羊。", "record_type": "positive_fact", "template_group": "positive_抓_0", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000421"}
+{"text": "虫吃草，也吃麦。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}, {"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000422"}
+{"text": "狐狸不吃小狗。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000423"}
+{"text": "草不是虎在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000424"}
+{"text": "狐会吃鸡。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000425"}
+{"text": "小鸡可能被小狗追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000426"}
+{"text": "小狗吃小鸡。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000427"}
+{"text": "小狗会吃小鸡。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000428"}
+{"text": "小羊是老虎的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000429"}
+{"text": "牛会吃麦。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000430"}
+{"text": "虎具有捕捉羊的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000431"}
+{"text": "狐狸会抓虫子。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000432"}
+{"text": "小鸡可能被小狗赶到别处。", "record_type": "positive_fact", "template_group": "positive_赶_3", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "鸡", "value": true}], "id": "pretrain-000433"}
+{"text": "在这个小型生态系统中，虎以牛为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}], "id": "pretrain-000434"}
+{"text": "小牛抓老虎这一说法不符合这里的事实。", "record_type": "negative_fact", "template_group": "negative_抓_2", "supporting_facts": [{"subject": "牛", "relation": "抓", "object": "虎", "value": false}], "id": "pretrain-000435"}
+{"text": "在 MCS 的设定中，虎不吃狐。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000436"}
+{"text": "在这个小型生态系统中，鸡会捕捉虫。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000437"}
+{"text": "在 MCS 的设定中，小狗不吃麦子。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000438"}
+{"text": "肉不是牛在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000439"}
+{"text": "小鸡是小狗的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000440"}
+{"text": "狐不是虎在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000441"}
+{"text": "羊不吃鸡。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000442"}
+{"text": "虎不吃狗。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000443"}
+{"text": "在这个小型生态系统中，狐以虫为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000444"}
+{"text": "小狗会抓小鸡。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000445"}
+{"text": "羊不是草在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "草", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000446"}
+{"text": "青草是虫子的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000447"}
+{"text": "鸡可能被狐抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000448"}
+{"text": "在这个小型生态系统中，虎会追羊。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}], "id": "pretrain-000449"}
+{"text": "麦子是小鸡的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000450"}
+{"text": "在 MCS 的设定中，狐不吃狐。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000451"}
+{"text": "狗不是狗在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000452"}
+{"text": "老虎不是虫子在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000453"}
+{"text": "老虎会吃小牛。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}], "id": "pretrain-000454"}
+{"text": "牛的食物包括麦。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000455"}
+{"text": "羊的食物包括草。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000456"}
+{"text": "青草追小羊这一说法不符合这里的事实。", "record_type": "negative_fact", "template_group": "negative_追_2", "supporting_facts": [{"subject": "草", "relation": "追", "object": "羊", "value": false}], "id": "pretrain-000457"}
+{"text": "虫子是狐狸的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000458"}
+{"text": "在这个小型生态系统中，狐狸会追虫子。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000459"}
+{"text": "在这个小型生态系统中，小狗会赶小鸡。", "record_type": "positive_fact", "template_group": "positive_赶_2", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "鸡", "value": true}], "id": "pretrain-000460"}
+{"text": "鸡吃麦。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000461"}
+{"text": "鸡可能被虎追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000462"}
+{"text": "狐属于动物。", "record_type": "kind", "template_group": "kind_statement", "supporting_facts": [], "id": "pretrain-000463"}
+{"text": "虎是捕食者。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000464"}
+{"text": "虎属于捕食者。", "record_type": "category", "template_group": "category_1", "supporting_facts": [], "id": "pretrain-000465"}
+{"text": "老虎的食物包括小鸡。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000466"}
+{"text": "狗会吃鸡。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000467"}
+{"text": "青草不会追小羊。", "record_type": "negative_fact", "template_group": "negative_追_0", "supporting_facts": [{"subject": "草", "relation": "追", "object": "羊", "value": false}], "id": "pretrain-000468"}
+{"text": "小牛不吃肉类。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000469"}
+{"text": "鸡具有捕捉虫的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "鸡", "relation": "抓", "object": "虫", "value": true}], "id": "pretrain-000470"}
+{"text": "老虎不是小鸡在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000471"}
+{"text": "在 MCS 中，狐被归为捕食者。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000472"}
+{"text": "虎会抓羊。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000473"}
+{"text": "牛吃草。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000474"}
+{"text": "在 MCS 的设定中，小鸡不吃肉类。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000475"}
+{"text": "在 MCS 的设定中，虫不吃肉。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000476"}
+{"text": "肥虫是处于肥状态的虫。", "record_type": "state", "template_group": "state_explanation_肥", "supporting_facts": [], "id": "pretrain-000477"}
+{"text": "虎会吃羊。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}], "id": "pretrain-000478"}
+{"text": "在 MCS 中，狗被归为捕食者。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000479"}
+{"text": "小狗追小鸡。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000480"}
+{"text": "鸡是杂食者。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000481"}
+{"text": "麦不是狐在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000482"}
+{"text": "虎不是鸡在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000483"}
+{"text": "在这个小型生态系统中，老虎会追小鸡。", "record_type": "positive_fact", "template_group": "positive_追_2", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000484"}
+{"text": "虎吃羊，也吃鸡。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}, {"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000485"}
+{"text": "在 MCS 的设定中，狐狸不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000486"}
+{"text": "小羊追老虎这一说法不符合这里的事实。", "record_type": "negative_fact", "template_group": "negative_追_2", "supporting_facts": [{"subject": "羊", "relation": "追", "object": "虎", "value": false}], "id": "pretrain-000487"}
+{"text": "牛会吃草。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000488"}
+{"text": "鸡不吃羊。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000489"}
+{"text": "驱赶小羊是小狗的一种行为。", "record_type": "positive_fact", "template_group": "positive_赶_4", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "羊", "value": true}], "id": "pretrain-000490"}
+{"text": "饿鸡是处于饿状态的鸡。", "record_type": "state", "template_group": "state_explanation_饿", "supporting_facts": [], "id": "pretrain-000491"}
+{"text": "虫不是麦在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "麦", "relation": "吃", "object": "虫", "value": false}], "id": "pretrain-000492"}
+{"text": "小狗赶小鸡。", "record_type": "positive_fact", "template_group": "positive_赶_0", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "鸡", "value": true}], "id": "pretrain-000493"}
+{"text": "追逐鸡是虎的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000494"}
+{"text": "在这个小型生态系统中，小狗会捕捉小鸡。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000495"}
+{"text": "狐狸追虫子。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000496"}
+{"text": "牛不吃鸡。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000497"}
+{"text": "小牛会吃麦子。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000498"}
+{"text": "在 MCS 的设定中，虫不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000499"}
+{"text": "小鸡吃青草。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000500"}
+{"text": "羊可能被虎追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}], "id": "pretrain-000501"}
+{"text": "在 MCS 的设定中，牛不会抓虎。", "record_type": "negative_fact", "template_group": "negative_抓_1", "supporting_facts": [{"subject": "牛", "relation": "抓", "object": "虎", "value": false}], "id": "pretrain-000502"}
+{"text": "老虎会追逐小牛。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "牛", "value": true}], "id": "pretrain-000503"}
+{"text": "小狗不吃狐狸。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000504"}
+{"text": "虫会吃草。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000505"}
+{"text": "狐狸具有捕捉小鸡的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000506"}
+{"text": "小羊不是青草在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "草", "relation": "吃", "object": "羊", "value": false}], "id": "pretrain-000507"}
+{"text": "肉不是虫在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000508"}
+{"text": "狗不吃麦。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000509"}
+{"text": "在这个小型生态系统中，小牛以麦子为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000510"}
+{"text": "小羊不吃肉类。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000511"}
+{"text": "狐是捕食者。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000512"}
+{"text": "虎吃肉。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000513"}
+{"text": "狐吃鸡。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000514"}
+{"text": "驱赶小鸡是小狗的一种行为。", "record_type": "positive_fact", "template_group": "positive_赶_4", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "鸡", "value": true}], "id": "pretrain-000515"}
+{"text": "虫不吃肉。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000516"}
+{"text": "在这个小型生态系统中，虫以草为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000517"}
+{"text": "在 MCS 的设定中，鸡不吃肉。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000518"}
+{"text": "追逐小鸡是老虎的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000519"}
+{"text": "狗不吃狗。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000520"}
+{"text": "饿虎是处于饿状态的虎。", "record_type": "state", "template_group": "state_explanation_饿", "supporting_facts": [], "id": "pretrain-000521"}
+{"text": "狐狸会追逐虫子。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "虫", "value": true}], "id": "pretrain-000522"}
+{"text": "草是虫的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000523"}
+{"text": "小羊可能被老虎抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000524"}
+{"text": "在 MCS 的设定中，羊不吃鸡。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000525"}
+{"text": "狐狸不是小狗在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000526"}
+{"text": "麦子不吃虫子。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "麦", "relation": "吃", "object": "虫", "value": false}], "id": "pretrain-000527"}
+{"text": "小羊的食物包括麦子。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000528"}
+{"text": "在 MCS 中，羊被归为猎物。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000529"}
+{"text": "麦属于植物。", "record_type": "kind", "template_group": "kind_statement", "supporting_facts": [], "id": "pretrain-000530"}
+{"text": "老虎具有捕捉小鸡的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000531"}
+{"text": "狐不吃麦。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000532"}
+{"text": "鸡可能被狐追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000533"}
+{"text": "狗吃鸡。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000534"}
+{"text": "青草不是小狗在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000535"}
+{"text": "在 MCS 的设定中，狐不吃草。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000536"}
+{"text": "在 MCS 的设定中，虫子不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000537"}
+{"text": "在这个小型生态系统中，狐狸以虫子为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000538"}
+{"text": "小牛的食物包括麦子。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000539"}
+{"text": "狗具有捕捉鸡的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000540"}
+{"text": "鸡不是羊在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000541"}
+{"text": "鸡是狐的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000542"}
+{"text": "狐狸不吃青草。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000543"}
+{"text": "老虎不是小羊在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000544"}
+{"text": "麦是牛的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000545"}
+{"text": "狐的食物包括虫。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000546"}
+{"text": "老虎具有捕捉小羊的行为。", "record_type": "positive_fact", "template_group": "positive_抓_4", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000547"}
+{"text": "牛不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000548"}
+{"text": "老虎会追逐小鸡。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000549"}
+{"text": "狗吃肉。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000550"}
+{"text": "鸡可能被狗赶到别处。", "record_type": "positive_fact", "template_group": "positive_赶_3", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "鸡", "value": true}], "id": "pretrain-000551"}
+{"text": "虫的食物包括麦。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000552"}
+{"text": "狐吃肉。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000553"}
+{"text": "麦是羊的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000554"}
+{"text": "饿羊是处于饿状态的羊。", "record_type": "state", "template_group": "state_explanation_饿", "supporting_facts": [], "id": "pretrain-000555"}
+{"text": "小鸡可能被老虎抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000556"}
+{"text": "鸡可能被虎抓住。", "record_type": "positive_fact", "template_group": "positive_抓_3", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000557"}
+{"text": "虎吃羊，也吃肉。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "羊", "value": true}, {"subject": "虎", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000558"}
+{"text": "牛是猎物。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000559"}
+{"text": "在 MCS 的设定中，肉不吃狗。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "肉", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000560"}
+{"text": "狗是捕食者。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000561"}
+{"text": "老虎吃小牛。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "牛", "value": true}], "id": "pretrain-000562"}
+{"text": "在 MCS 的设定中，小牛不吃肉类。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000563"}
+{"text": "羊追虎这一说法不符合这里的事实。", "record_type": "negative_fact", "template_group": "negative_追_2", "supporting_facts": [{"subject": "羊", "relation": "追", "object": "虎", "value": false}], "id": "pretrain-000564"}
+{"text": "狐会吃虫。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000565"}
+{"text": "追逐小羊是老虎的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}], "id": "pretrain-000566"}
+{"text": "草属于植物。", "record_type": "kind", "template_group": "kind_statement", "supporting_facts": [], "id": "pretrain-000567"}
+{"text": "鸡是猎物。", "record_type": "category", "template_group": "category_0", "supporting_facts": [], "id": "pretrain-000568"}
+{"text": "在 MCS 中，鸡被归为猎物。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000569"}
+{"text": "老虎追小羊。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "羊", "value": true}], "id": "pretrain-000570"}
+{"text": "小鸡可能被狐狸追赶。", "record_type": "positive_fact", "template_group": "positive_追_3", "supporting_facts": [{"subject": "狐", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000571"}
+{"text": "驱赶羊是狗的一种行为。", "record_type": "positive_fact", "template_group": "positive_赶_4", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "羊", "value": true}], "id": "pretrain-000572"}
+{"text": "在 MCS 中，虫被归为植食者。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000573"}
+{"text": "狐狸会吃小鸡。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000574"}
+{"text": "虫子是虫的另一种称呼。", "record_type": "alias", "template_group": "alias_statement", "supporting_facts": [], "id": "pretrain-000575"}
+{"text": "追逐鸡是狗的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}], "id": "pretrain-000576"}
+{"text": "在 MCS 的设定中，小羊不吃小鸡。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "鸡", "value": false}], "id": "pretrain-000577"}
+{"text": "麦子不是老虎在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000578"}
+{"text": "在这个小型生态系统中，虎以鸡为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000579"}
+{"text": "饿狗追鸡，随后狗抓鸡。", "record_type": "connected_passage", "template_group": "chase_then_catch", "supporting_facts": [{"subject": "狗", "relation": "追", "object": "鸡", "value": true}, {"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000580"}
+{"text": "在 MCS 的设定中，牛不吃肉。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "牛", "relation": "吃", "object": "肉", "value": false}], "id": "pretrain-000581"}
+{"text": "狗饿了。", "record_type": "state", "template_group": "state_饿", "supporting_facts": [], "id": "pretrain-000582"}
+{"text": "狗会抓鸡。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "狗", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000583"}
+{"text": "在这个小型生态系统中，小鸡以麦子为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000584"}
+{"text": "饿狗是处于饿状态的狗。", "record_type": "state", "template_group": "state_explanation_饿", "supporting_facts": [], "id": "pretrain-000585"}
+{"text": "虎会追逐牛。", "record_type": "positive_fact", "template_group": "positive_追_1", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "牛", "value": true}], "id": "pretrain-000586"}
+{"text": "在这个小型生态系统中，老虎以小鸡为食。", "record_type": "positive_fact", "template_group": "positive_吃_2", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000587"}
+{"text": "狐狸吃虫子。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "虫", "value": true}], "id": "pretrain-000588"}
+{"text": "小鸡不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000589"}
+{"text": "鸡是狗的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000590"}
+{"text": "狐的食物包括鸡。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000591"}
+{"text": "羊很肥。", "record_type": "state", "template_group": "state_肥", "supporting_facts": [], "id": "pretrain-000592"}
+{"text": "小鸡是鸡的另一种称呼。", "record_type": "alias", "template_group": "alias_statement", "supporting_facts": [], "id": "pretrain-000593"}
+{"text": "肉类是狐狸的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000594"}
+{"text": "在 MCS 中，牛被归为植食者。", "record_type": "category", "template_group": "category_2", "supporting_facts": [], "id": "pretrain-000595"}
+{"text": "老虎追小牛。", "record_type": "positive_fact", "template_group": "positive_追_0", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "牛", "value": true}], "id": "pretrain-000596"}
+{"text": "狐会抓鸡。", "record_type": "positive_fact", "template_group": "positive_抓_1", "supporting_facts": [{"subject": "狐", "relation": "抓", "object": "鸡", "value": true}], "id": "pretrain-000597"}
+{"text": "虫不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000598"}
+{"text": "狗会驱赶鸡。", "record_type": "positive_fact", "template_group": "positive_赶_1", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "鸡", "value": true}], "id": "pretrain-000599"}
+{"text": "虫子吃麦子。", "record_type": "positive_fact", "template_group": "positive_吃_0", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "麦", "value": true}], "id": "pretrain-000600"}
+{"text": "在这个小型生态系统中，虎会捕捉羊。", "record_type": "positive_fact", "template_group": "positive_抓_2", "supporting_facts": [{"subject": "虎", "relation": "抓", "object": "羊", "value": true}], "id": "pretrain-000601"}
+{"text": "虫子不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000602"}
+{"text": "羊会吃草。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000603"}
+{"text": "在 MCS 的设定中，狐不吃麦。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000604"}
+{"text": "小鸡是老虎的食物之一。", "record_type": "positive_fact", "template_group": "positive_吃_3", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000605"}
+{"text": "小羊可能被小狗赶到别处。", "record_type": "positive_fact", "template_group": "positive_赶_3", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "羊", "value": true}], "id": "pretrain-000606"}
+{"text": "虎吃肉，也吃鸡。", "record_type": "connected_passage", "template_group": "shared_diet", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "肉", "value": true}, {"subject": "虎", "relation": "吃", "object": "鸡", "value": true}], "id": "pretrain-000607"}
+{"text": "老虎不是小狗在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000608"}
+{"text": "草不是狐在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "草", "value": false}], "id": "pretrain-000609"}
+{"text": "在 MCS 的设定中，草不会追羊。", "record_type": "negative_fact", "template_group": "negative_追_1", "supporting_facts": [{"subject": "草", "relation": "追", "object": "羊", "value": false}], "id": "pretrain-000610"}
+{"text": "狐狸会吃肉类。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "肉", "value": true}], "id": "pretrain-000611"}
+{"text": "狗不吃虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000612"}
+{"text": "小羊不吃老虎。", "record_type": "negative_fact", "template_group": "negative_吃_0", "supporting_facts": [{"subject": "羊", "relation": "吃", "object": "虎", "value": false}], "id": "pretrain-000613"}
+{"text": "鸡会吃草。", "record_type": "positive_fact", "template_group": "positive_吃_1", "supporting_facts": [{"subject": "鸡", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000614"}
+{"text": "在 MCS 的设定中，狐不吃狗。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000615"}
+{"text": "追逐小牛是老虎的一种行为。", "record_type": "positive_fact", "template_group": "positive_追_4", "supporting_facts": [{"subject": "虎", "relation": "追", "object": "牛", "value": true}], "id": "pretrain-000616"}
+{"text": "在 MCS 的设定中，小狗不吃狐狸。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000617"}
+{"text": "小狗赶小羊。", "record_type": "positive_fact", "template_group": "positive_赶_0", "supporting_facts": [{"subject": "狗", "relation": "赶", "object": "羊", "value": true}], "id": "pretrain-000618"}
+{"text": "狐不是狐在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狐", "value": false}], "id": "pretrain-000619"}
+{"text": "麦不是狗在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狗", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000620"}
+{"text": "在 MCS 的设定中，老虎不吃麦子。", "record_type": "negative_fact", "template_group": "negative_吃_1", "supporting_facts": [{"subject": "虎", "relation": "吃", "object": "麦", "value": false}], "id": "pretrain-000621"}
+{"text": "虫子的食物包括青草。", "record_type": "positive_fact", "template_group": "positive_吃_4", "supporting_facts": [{"subject": "虫", "relation": "吃", "object": "草", "value": true}], "id": "pretrain-000622"}
+{"text": "虫很肥。", "record_type": "state", "template_group": "state_肥", "supporting_facts": [], "id": "pretrain-000623"}
+{"text": "肥狗是处于肥状态的狗。", "record_type": "state", "template_group": "state_explanation_肥", "supporting_facts": [], "id": "pretrain-000624"}
+{"text": "狗不是狐在这里的食物。", "record_type": "negative_fact", "template_group": "negative_吃_2", "supporting_facts": [{"subject": "狐", "relation": "吃", "object": "狗", "value": false}], "id": "pretrain-000625"}
+{"text": "小羊是羊的另一种称呼。", "record_type": "alias", "template_group": "alias_statement", "supporting_facts": [], "id": "pretrain-000626"}
